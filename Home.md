@@ -5,3 +5,13 @@ This wiki will document the software components of my Zettelkasten, and will inc
 ## Backwards-compatible Folgezettel IDs in Zettlr
 
 A Folgezettel ID is the coordinate of a note in a distinguished spanning tree for (a connected component of) the directed graph of notes in a Zettelkasten. The term Folgezettel means note sequence in German. The term may have been introduced into the literature on Niklas Luhmann's Zettelkasten by Dr. Daniel Lüdecke; it is not known to have used by Luhmann. For a discussion of note sequences in Niklas Luhmann's work, see [Introduction to Luhmann's Zettelkasten-thinking and its technical implementation](https://strengejacke.files.wordpress.com/2015/10/introduction-into-luhmanns-zettelkasten-thinking.pdf).
+
+To enable backward-compatible Folgezettel IDs in Zettler:
+
+1. Within Zettlr under Preferences > Zettelkasten > ID regular expression, replace (d\{14}) with (\d\w{13,})
+2. Restart Zettlr
+
+Note: filenames and Zettel IDs will continue to be generated using the "Pattern used to generate new IDS" defined in Preferences > Zettelkasten. The default pattern in Zettlr is the 14 character string ```%Y%M%D%h%m%s```. With the above change, it is now possible to modify the ID using characters from the set [a-zA-Z0-9_] and Zettlr will find the new IDs as well as any timestamp IDs. To ensure that Zettlr finds these IDs, IDs should appear before anything else that might match ```(\d\w{13,})```, e.g., at the first ```H1``` header. By default, the filename of the Zettel will be the timestamp as before, but can be renamed to ```ID.md``` with ```ctrl-R```. The ID ```0a1_202202221123``` is an example. The underscore is used to separate the Folgezettel portion from the generated timestamp. 
+
+The pattern ```(\d\w{13,})``` was chosen (as opposed to ```(\d{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin with at least one digit--this is compatible with Niklas Luhmann's IDs.
+
