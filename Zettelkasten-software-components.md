@@ -1,4 +1,4 @@
-There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (which might as well be Windows XP), so my software choices have been accordingly constrained. As of February 25, 2022 the software components of my digital Zettelkasten are the following.
+There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (which might as well be Windows XP), so my software choices have been constrained. As of February 25, 2022 the software components of my digital Zettelkasten are the following.
 
 * Zettlr 2.2.3
 * Pandoc 2.16.1 (bundled with Zettlr)
@@ -11,4 +11,5 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 * [Stylus Labs Write](http://www.styluslabs.com/) 
 * A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
 
-The software components don't configure themselves--some work is needed. For useable 
+## Zettlr configuration files
+The software components don't configure themselves--some work is needed. 
