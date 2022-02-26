@@ -8,6 +8,6 @@ As of February 25, 2022 the software components of my Zettelkasten are
 
 ## Additional software components
 
-* Stylus Labs Write 
-* A Cornell Notes Template SVG file, available at https://github.com/flengyel/CornellNotesTemplate
+* [Stylus Labs Write](http://www.styluslabs.com/) 
+* A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
 
