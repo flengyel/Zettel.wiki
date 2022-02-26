@@ -2,7 +2,7 @@
 
 This wiki will document the software components of my Zettelkasten, and will include some software configuration notes, definitions of terms, and references to the literature. Time permitting, I will attempt to impose a sensible order on what follows, after a few successive drafts. 
 
-One question you might have: what do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. I'm certain that if I were to step on a higher plane, the plane would sag and occupy a lower position than before I stepped onto to it. At least this has been my experience. 
+What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. I'm certain that if I were to step on a higher plane, the plane would sag and occupy a lower position in the Empyrean than before I stepped onto to it.  
 
 [[Zettelkasten software components]] An inventory of the software components I use. There are many ways to implement a digital Zettelkasten. The list given here isn't an implied criticism of any other software that might be used.
 
