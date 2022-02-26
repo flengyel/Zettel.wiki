@@ -29,3 +29,8 @@ Note: filenames and Zettel IDs will continue to be generated using the "Pattern 
 
 The pattern ```(\d[\w\.]{13,})``` was chosen (as opposed to ```(\d{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin with at least one digit--this is compatible with Niklas Luhmann's IDs.
 
+### Variation: dot-delimited timestamps
+Suppose you would prefer only timestamp IDs of the form ```####.####.####```. This can be configured as follows.
+1. Within Zettlr under Preferences > Zettelkasten > ID regular expression, replace ```(d\{14})``` with ```(\d{4}.\d{4}.\d{4})```
+2. Also under Preferences > Zettelkasten > Pattern used to generate new IDs, replace ```%Y%M%D%h%m%s``` with ```%Y.%M%D.%h%m```
+3. Restart Zettlr
