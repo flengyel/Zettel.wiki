@@ -3,7 +3,7 @@ NOTE: this is an archived copy of an article first posted on [Zettelkasten.de](h
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens (Ahrens 2017). The book reads as though it emerged unedited from the author’s Zettelkasten. The most important type of note doesn’t have a name. This review aims to settle the record.
 
 ## Note categories named and unnamed
-Ahrens discusses five categories of notes: three main descriptive categories of notes: fleeting notes, permanent notes and project notes; and two subcategories of permanent notes, literature notes and Zettels, although the term Zettel occurs nowhere in Ahrens (Ahrens, 41). These terms are defined in “Note categories in detail” below, after some remarks on the components of a Zettekasten and on workflow in the Zettelkasten Method according to Ahrens.
+Ahrens discusses five categories of notes. There are three main descriptive categories of notes: _fleeting notes_, _permanent notes_ and _project notes_. Additionally, there are two subcategories of _permanent notes_: literature notes and Zettels, although the term Zettel occurs nowhere in Ahrens (Ahrens, 41). These terms are defined in “Note categories in detail” below, after some remarks on the components of a Zettekasten and on workflow in the Zettelkasten Method according to Ahrens.
 
 ### Zettelkasten components
 A Zettelkasten consists of three components: a slip-box, which may be implemented in editing and note-linking software such as The Archive, Logseq, Obsidian, Roam Research, Zettel Notes, or Zettlr; a reference manager, such as Zotero or Mendeley; and, a pen and notebook or paper for so-called fleeting notes, to be defined (Ahrens, 29–30).
@@ -17,7 +17,7 @@ The Zettelkasten Method is a description of the standardized note formats used a
 In Ahrens’ account of Niklas Luhmann’s Zettelkasten workflow, Luhmann first wrote brief literature notes and used these to write self-contained permanent notes called Zettels, which Luhmann wrote carefully, as if for publication (Ahrens, 17–18, 43).
 
 #### Ahrens’ workflow
-For Ahrens, the Zettelkasten workflow begins with fleeting notes, which could be revised as literature notes, which are further developed as Zettels; otherwise the fleeting notes are revised directly as Zettels (Ahrens, 23). In the rare circumstance that one’s thoughts are fully formed as if for print, the preliminary fleeting and literature note steps can be skipped, and one writes a Zettel (Ahrens, 23).
+For Ahrens, the Zettelkasten workflow begins with fleeting notes, which could be revised as literature notes, which are further developed as Zettels; otherwise the fleeting notes are revised directly as Zettels (Ahrens, 23). In the rare circumstance that one’s thoughts are fully formed as if for print, the preliminary fleeting and literature note steps can be skipped, and one writes a Zettel (Ahrens, 23). Literature notes are stored in the reference manager and Zettels are stored in the slip-box.
 
 Ahrens misses an opportunity to revisit Luhmann’s workflow in terms of the descriptive categories Ahrens identifies, and to relate Luhmann’s workflow to the workflow he presents in section 2.1 (Ahrens, 23). Examples and diagrams of the workflow would have been helpful. This should have presented no problem, as Ahrens states that “[s]implicity is paramount” (Ahrens, 38–40).
 
