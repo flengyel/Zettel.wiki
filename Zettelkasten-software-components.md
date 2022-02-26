@@ -1,6 +1,6 @@
 There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (which might as well be Windows XP), so my software choices have been constrained. As of February 25, 2022 the software components of my digital Zettelkasten are the following.
 
-* Zettlr 2.2.3
+* [Zettlr](https://zettlr.com) 2.2.3
 * Pandoc 2.16.1 (bundled with Zettlr)
 * MiKTeX 22.1
 * Zotero 5.0.96.3
@@ -8,7 +8,8 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 
 ## Additional software components
 
-* [Stylus Labs Write](http://www.styluslabs.com/) 
+* [Zettel Notes](https://znotes.thedoc.eu.org/) My favorite mobile Zettelkast app. For Android (but better than anything available for iOS).
+* [Stylus Labs Write](http://www.styluslabs.com/) For writing handwritten notes with a stylus.
 * A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
 
 ## Zettlr configuration files
