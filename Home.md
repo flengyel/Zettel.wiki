@@ -8,10 +8,17 @@ A Folgezettel ID is the coordinate of a note in a distinguished spanning tree fo
 
 To enable backward-compatible Folgezettel IDs in [Zettlr](https://zettlr.com):
 
-1. Within Zettlr under Preferences > Zettelkasten > ID regular expression, replace (d\{14}) with (\d\w{13,})
+1. Within Zettlr under Preferences > Zettelkasten > ID regular expression, replace ```(d\{14})``` with ```(\d[\w\.]{13,})```
+2. Also under Preferences > Zettelkasten > Pattern used to generate new IDs, replace ```%Y%M%D%h%m%s``` with ```%Y.%M%D.%h%m```
 2. Restart Zettlr
 
-Note: filenames and Zettel IDs will continue to be generated using the "Pattern used to generate new IDs" defined in Preferences > Zettelkasten. The default pattern in Zettlr is the 14 character string ```%Y%M%D%h%m%s```. With the above change, it is now possible to modify the ID using characters from the set [a-zA-Z0-9_] and Zettlr will find the new IDs as well as any timestamp IDs. To ensure that Zettlr finds these IDs, IDs should appear before anything else that might match ```(\d\w{13,})```, e.g., at the first ```H1``` header. By default, the filename of the Zettel will be the timestamp as before, but can be renamed to ```ID.md``` with ```ctrl-R```. The ID ```0a1_202202221123``` is an example. The underscore is used to separate the Folgezettel portion from the generated timestamp. 
+Note: filenames and Zettel IDs will continue to be generated using the "Pattern used to generate new IDs" defined in Preferences > Zettelkasten. The default pattern in Zettlr is the 14 character string ```%Y%M%D%h%m%s```. With the above change, it is now possible to modify the ID using characters from the set [a-zA-Z0-9_] and Zettlr will find the new IDs as well as any timestamp IDs. To ensure that Zettlr finds these IDs, IDs should appear before anything else that might match ```(\d\w{13,})```, e.g., at the first ```H1``` header. By default, the filename of the Zettel will be the timestamp as before, but can be renamed to ```ID.md``` with ```ctrl-R```. 
 
-The pattern ```(\d\w{13,})``` was chosen (as opposed to ```(\d{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin with at least one digit--this is compatible with Niklas Luhmann's IDs.
+
+### Example IDs
+
+* Combined Folgezettel with timestamp: ```0a1_202202221123```. The underscore is used to separate the Folgezettel portion from the generated timestamp. 
+* More readable timestamps: ```2022.0225.2239```. Here periods are used to separate the year, month and day, and hours and minutes into groups of four digits each. This is the automatically generated timestamp--there is no need to use ctrl-R to change the name of the file to match the generated ID. 
+
+The pattern ```(\d[\w\.]{13,})``` was chosen (as opposed to ```(\d{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin with at least one digit--this is compatible with Niklas Luhmann's IDs.
 
