@@ -2,8 +2,6 @@
 
 This wiki will document the software components of my Zettelkasten, and will include some software configuration notes, definitions of terms, and references to the literature. Time permitting, I will attempt to impose a sensible order on what follows, after a few successive drafts. 
 
-What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. I'm certain that if I were to step on a higher plane, the plane would sag and occupy a lower position in the Empyrean than before I stepped onto to it.  
-
 [[Zettelkasten software components]] An inventory of the software components I use. There are many ways to implement a digital Zettelkasten. The list given here isn't an implied criticism of any other software that might be used.
 
 [[From Fleeting Notes to Project Notes]] Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens. This is a lightly modified copy of an article originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post is CC BY-SA 4.0 (I'm the author), as is this wiki. 
@@ -34,3 +32,7 @@ Suppose you would prefer only timestamp IDs of the form ```####.####.####```. Th
 1. Within [Zettlr](https://zettlr.com) under ```Preferences > Zettelkasten > ID regular expression```, replace ```(d\{14})``` with ```(\d{4}.\d{4}.\d{4})```
 2. Also under ```Preferences > Zettelkasten > Pattern used to generate new IDs```, replace ```%Y%M%D%h%m%s``` with ```%Y.%M%D.%h%m```
 3. Restart [Zettlr](https://zettlr.com)
+
+# Extremely personal matters
+What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. I'm certain that if I were to step on a higher plane, the plane would sag and occupy a lower position in the Empyrean than before I stepped onto to it.  
+
