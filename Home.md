@@ -6,7 +6,7 @@ What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas 
 
 [[Zettelkasten software components]] An inventory of the software components I use. There are many ways to implement a digital Zettelkasten. The list given here isn't an implied criticism of any other software that might be used.
 
-[[From Fleeting Notes to Project Notes]] An archived copy of an explanation of the vocabulary in Ahrens' How To Take Smart Notes, originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post is CC BY-SA 4.0 (I'm the author).
+[[From Fleeting Notes to Project Notes]] An archived copy of an explanation of the vocabulary in the English translation of Ahrens' _How To Take Smart Notes_, originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). In the original German, terms like "literature note" don't have the sense of a noun, rather these are notes derived from literature. However, we deal with the English translation. The post is CC BY-SA 4.0 (I'm the author). 
 
 ## Backward-compatible Folgezettel IDs and more readable timestamps in Zettlr
 
