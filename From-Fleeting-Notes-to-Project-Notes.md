@@ -57,10 +57,10 @@ Ahrens refers to these notes as “the main notes in the slip-box” in exactly 
 ### Malleability?
 Zettels are permanent notes, but not conversely. Moreover, neither Zettels nor Literature Notes are immutable as their name might suggest. They can be revised—however, I advise caution when revising permanent notes. There are trade-offs to be aware of. Zettels are supposed to be self-contained: revision could result in loss of context (Ahrens 44). Since Zettels are linked to other Zettels, changing one Zettel could affect any other note connected to it, directly or indirectly. There is also the risk of obliterating history; of losing track of mistakes and dead ends to avoid; and of creating a misleading record of ever-upward progress (Ahrens, 125–127).
 
-[…] our culture is focused on success and how we neglect the important lessons from failure (Burkeman 2013).
+> […] our culture is focused on success and how we neglect the important lessons from failure (Burkeman 2013).  
 (Ahrens, 125)
 
-It is very good to know what has already proven to not work if we try to come up with new ideas that do work.
+> It is very good to know what has already proven to not work if we try to come up with new ideas that do work.  
 (Ahrens, 127)
 
 ## Project notes
