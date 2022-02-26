@@ -6,7 +6,10 @@ What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas 
 
 [[Zettelkasten software components]] An inventory of the software components I use. There are many ways to implement a digital Zettelkasten. The list given here isn't an implied criticism of any other software that might be used.
 
+[[From Fleeting Notes to Project Notes]] An archived copy of a CC BY-SA 4.0 post also available at [  ]()
+
 ## Backward-compatible Folgezettel IDs and more readable timestamps in Zettlr
+
 
 A Folgezettel ID is the coordinate of a note in a distinguished spanning tree for (a connected component of) the directed graph of notes in a Zettelkasten. The term Folgezettel means note sequence in German. The term may have been introduced into the literature on Niklas Luhmann's Zettelkasten by Dr. Daniel Lüdecke; it is not known to have used by Luhmann. For a discussion of note sequences in Niklas Luhmann's work, see [Introduction to Luhmann's Zettelkasten-thinking and its technical implementation](https://strengejacke.files.wordpress.com/2015/10/introduction-into-luhmanns-zettelkasten-thinking.pdf).  A good overview of Niklas Luhmann's workflow, including Luhmann's note-sequence numbering scheme is [Niklas Luhmann’s Card Index: The Fabrication of Serendipity](https://sociologica.unibo.it/article/view/8350/8270) by Johannes F.K. Schmidt. An interminable series of posts on Folgezettel (for which I am partly responsible) is available at https://zettelkasten.de/folgezettel/.
 
