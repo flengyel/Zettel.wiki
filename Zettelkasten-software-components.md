@@ -2,7 +2,7 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 
 * [Zettlr](https://zettlr.com) 2.2.3
 * [Pandoc](https://pandoc.org/) 2.16.1 (bundled with Zettlr)
-* MiKTeX 22.1
+* [MiKTeX](https://miktex.org/) 22.1
 * Zotero 5.0.96.3
 * BetterBibTeX 6.2.2
 
