@@ -1,4 +1,4 @@
-NOTE: this is an archived copy of an article first posted on [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post as is this copy is CC BY-SA 4.0 (I'm the author). There are some minor revisions in this version.
+<small>NOTE: this is an archived copy of an article first posted on [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post&mdash;as is this revised copy&mdash;is CC BY-SA 4.0 (I'm the author, F Lengyel). There are some minor revisions in this version.</small>
 
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens (Ahrens 2017). The book reads as though it emerged unedited from the author’s Zettelkasten. The most important type of note doesn’t have a name. This review aims to settle the record.
 
