@@ -1,6 +1,6 @@
 NOTE: this is an archived copy of an article first posted on [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post as is this copy is CC BY-SA 4.0 (I'm the author). There are some minor revisions in this version.
 
-Terminological troubles beset the account of note categories in How To Take Smart Notes by Sönke Ahrens (Ahrens 2017). The book reads as though it emerged unedited from the author’s Zettelkasten. The most important type of note doesn’t have a name. This review aims to settle the record.
+Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens (Ahrens 2017). The book reads as though it emerged unedited from the author’s Zettelkasten. The most important type of note doesn’t have a name. This review aims to settle the record.
 
 ## Note categories named and unnamed
 Ahrens discusses five categories of notes: three main descriptive categories of notes: fleeting notes, permanent notes and project notes; and two subcategories of permanent notes, literature notes and Zettels, although the term Zettel occurs nowhere in Ahrens (Ahrens, 41). These terms are defined in “Note categories in detail” below, after some remarks on the components of a Zettekasten and on workflow in the Zettelkasten Method according to Ahrens.
