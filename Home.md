@@ -40,5 +40,6 @@ What do I use the Zettelkasten for? Writing, full stop (that includes mathematic
 > It would sag below the Empyrean.  
 > &mdash;Testiclies, Gonadology
 
+Not to mention paralipsis, I can't bring myself to mention the Zettelkasten as a dumping ground for self-help literature. 
 
 
