@@ -47,3 +47,4 @@ As for self-awareness, I rely on the [unintentional Haiku of David Hume](https:/
 > doubt and ignorance.  
 > – David Hume. A Treatise of Human Nature, Book 1, SECTION IV, Part 7, Paragraph 2
 
+Enough! I leave the [animadversions to Andy Matuschak](https://notes.andymatuschak.org/zUMFE66dxeweppDvgbNAb5hukXzXQu8ErVNv?stackedNotes=z6GNVv6RyFDewy11ZgXzce8agWxSLwJ6Ub5Rw&stackedNotes=z5WDNZizsbAzE1p2BLwr339fV4TCpzNvaztP2)
