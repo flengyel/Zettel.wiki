@@ -37,7 +37,7 @@ Suppose you would prefer only timestamp IDs of the form ```####.####.####```. Th
 What do I use the Zettelkasten for? Writing, full stop (that includes mathematics). In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have their uses for Zettelkasten, such as ascension to a higher plane of being. Let us recall the salutary verse \ of the prophetic poet Testiclies:
 
 > When I upon a higher plane alight   
-> Below th'empyrean it falls alright.  
+> Below th'empyrean it drops alright.  
 > – Testiclies. Gonadology, the Fortitudes. vol II.
 
 As for self-awareness, I rely on the [unintentional Haiku of David Hume](https://leiterreports.typepad.com/blog/2019/09/unintional-haikus-of-the-philosophers.html):
