@@ -40,7 +40,7 @@ What do I use the Zettelkasten for? Writing, full stop (that includes mathematic
 > Below th'empyrean it falls alright.  
 > – Testiclies. Gonadology, the Fortitudes. vol II.
 
-As far as self-awareness goes, I rely on the inadvertent Haiku of David Hume:
+As for enhanced self-awareness, I rely on the [unintentional Haiku of David Hume](https://leiterreports.typepad.com/blog/2019/09/unintional-haikus-of-the-philosophers.html):
 
 > When I turn my eye  
 > inward, I find nothing but  
