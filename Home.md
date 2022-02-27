@@ -34,5 +34,11 @@ Suppose you would prefer only timestamp IDs of the form ```####.####.####```. Th
 3. Restart [Zettlr](https://zettlr.com)
 
 # Extremely personal matters
-What do I use the Zettelkasten for? Writing, full stop. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. I'm certain that if I were to step on a higher plane, the plane would sag and occupy a lower position in the Empyrean than before I stepped onto to it.  
+What do I use the Zettelkasten for? Writing, full stop. This includes mathematics. In this I follow Niklas Luhmann and S&ouml;nke Ahrens. Others have other uses for their Zettelkasten, such as ascension to a higher plane of being. But in the words of ancient Testiclies:
+
+> Were I to step onto a higher plane   
+> It would sag below the Empyrean.  
+> &mdash;Testiclies, Gonadology
+
+
 
