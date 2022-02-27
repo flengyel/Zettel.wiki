@@ -40,7 +40,7 @@ What do I use the Zettelkasten for? Writing, full stop (that includes mathematic
 > Droop I below th'empyrean alright.  
 > – Testiclies, Gonadology
 
-As far as looking inward, I rely on the inadvertent Haiku of David Hume:
+As far as self-awareness goes, I rely on the inadvertent Haiku of David Hume:
 
 > When I turn my eye  
 > inward, I find nothing but  
