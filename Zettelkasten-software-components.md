@@ -12,7 +12,7 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 * [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (wacom cintiq or iPad) with a stylus.
 * A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
 * SageMath 9.5, compiled from source
-* Jupiter notebooks 
+* Jupyter notebooks 
 
 
 ## Zettlr configuration files
