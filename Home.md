@@ -25,7 +25,7 @@ Note: filenames and Zettel IDs will continue to be generated using the "Pattern 
 * Combined Folgezettel with timestamp: ```0a1_202202221123```. The underscore is used to separate the Folgezettel portion from the generated timestamp. 
 * More readable timestamps: ```2022.0225.2239```. Here periods are used to separate the year, month and day, and hours and minutes into groups of four digits each. This is the automatically generated timestamp--there is no need to use ctrl-R to change the name of the file to match the generated ID. 
 
-The pattern ```(\d[\w\.]{12,}\d)``` was chosen (as opposed to ```(\d{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin and end with a digit. The ending digit is to prevent the extension ```.md``` from matching the ID.
+The pattern ```(\d[\w\.]{12,}\d)``` was chosen (as opposed to ```(\w{14,})```, our original choice) to prevent Zettlr's ID highlighting algorithm from highlighting words with 14 or more characters such as 'implementation'. Also, IDs in Zettlr should not have many matches in Markdown documents. Finally, IDs matching this pattern must begin and end with a digit. The ending digit is to prevent the extension ```.md``` from matching the ID.
 
 ### Variation: dot-delimited user-friendly timestamps
 Suppose you would prefer only timestamp IDs of the form ```####.####.####```. This can be configured as follows.
