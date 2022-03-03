@@ -15,4 +15,4 @@ An inventory of the software components and configuration files I use. There are
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens. This is a lightly modified copy of an article originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post is CC BY-SA 4.0 (I'm the author), as is this wiki. 
 
 
-# [[Extremely personal matters]]
+## [[Extremely personal matters]]
