@@ -8,7 +8,9 @@ To enable backward-compatible Folgezettel IDs in [Zettlr](https://zettlr.com):
 2. Also under ```Preferences > Zettelkasten > Pattern used to generate new IDs```, replace ```%Y%M%D%h%m%s``` with ```%Y.%M%D.%h%m```
 3. Restart [Zettlr](https://zettlr.com)
 
-Note: filenames and Zettel IDs will continue to be generated using the "Pattern used to generate new IDs" defined in Preferences > Zettelkasten. The default pattern in [Zettlr](https://zettlr.com) is the 14 character string ```%Y%M%D%h%m%s```. With the above change, it is now possible to modify the ID using characters from the set ```[a-zA-Z0-9_.]``` (excluding the dashes) and Zettlr will find the new IDs as well as any timestamp IDs. To ensure that [Zettlr](https://zettlr.com) finds these IDs, IDs should appear before anything else that might match ```(\d[\w\.]{12,}\d)```, e.g., at the first ```H1``` header. By default, the filename of the Zettel will be the timestamp as before, but can be renamed to ```%id.md``` with ```ctrl-R```. 
+Note: filenames and Zettel IDs will continue to be generated using the "Pattern used to generate new IDs" defined in Preferences > Zettelkasten. The default pattern in [Zettlr](https://zettlr.com) is the 14 character string ```%Y%M%D%h%m%s```. With the above change, it is now possible to modify the ID using characters from the set ```[a-zA-Z0-9_.]``` (excluding the dashes) and Zettlr will find the new IDs as well as any timestamp IDs. To ensure that [Zettlr](https://zettlr.com) finds these IDs, IDs should appear before anything else that might match ```(\d[\w\.]{12,}\d)```, e.g., at the first ```H1``` header. 
+
+**IMPORTANT.** By default, the filename of the Zettel will be the timestamp as before. The file can be renamed to ```%id.md``` with ```ctrl-R```. This is how I ensure that the filenames match the IDs in Zettlr.
 
 
 ### Example IDs
