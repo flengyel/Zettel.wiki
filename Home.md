@@ -4,11 +4,11 @@ This wiki will document the software components of my Zettelkasten, and will inc
 
 ## [[Backward-compatible Folgezettel IDs and user-friendly timestamps in Zettlr]] 
 
-The latest version of the backward-compatible Folgezettel IDs for Zettlr are here.
+The latest version of the backward-compatible Folgezettel IDs for Zettlr is here.
 
 ## [[Zettelkasten software components]] 
 
-An inventory of the software components and configuration files I use. There are many ways to implement a digital Zettelkasten. The list given here isn't an implied criticism of any other software that might be used.
+An inventory of the software components and configuration files I use. There are many ways to implement a digital Zettelkasten. The list isn't an implied criticism of any other software that might be used.
 
 ## [[From Fleeting Notes to Project Notes]] 
 
