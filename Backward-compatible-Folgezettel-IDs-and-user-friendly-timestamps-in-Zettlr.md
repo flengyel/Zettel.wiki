@@ -1,6 +1,6 @@
 A Folgezettel ID is the coordinate of a note in a distinguished spanning tree for (a connected component of) the directed graph of notes in a Zettelkasten. The term Folgezettel means note sequence in German. The term may have been introduced into the literature on Niklas Luhmann's Zettelkasten by Dr. Daniel Lüdecke; it is not known to have used by Luhmann. For a discussion of note sequences in Niklas Luhmann's work, see [Introduction to Luhmann's Zettelkasten-thinking and its technical implementation](https://strengejacke.files.wordpress.com/2015/10/introduction-into-luhmanns-zettelkasten-thinking.pdf).  A good overview of Niklas Luhmann's workflow, including Luhmann's note-sequence numbering scheme is [Niklas Luhmann’s Card Index: The Fabrication of Serendipity](https://sociologica.unibo.it/article/view/8350/8270) by Johannes F.K. Schmidt. An interminable series of posts on Folgezettel (for which I am partly responsible) is available at https://zettelkasten.de/folgezettel/.
 
-To enable backward-compatible Folgezettel IDs in [Zettlr](https://zettlr.com):
+## Enabling backward-compatible Folgezettel IDs in [Zettlr](https://zettlr.com):
 
 1. Within [Zettlr](https://zettlr.com) under ```Preferences > Zettelkasten > ID regular expression```, replace ```(d\{14})``` with ```(\d[\w\.]{12,}\d)```
 2. Also under ```Preferences > Zettelkasten > Pattern used to generate new IDs```, replace ```%Y%M%D%h%m%s``` with ```%Y.%M%D.%h%m```
