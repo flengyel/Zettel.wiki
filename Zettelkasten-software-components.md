@@ -13,7 +13,9 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 * A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
 * [SageMath](https://SageMath.org) 9.5, compiled from source + Jupyter notebooks
 * Scrivener 3.0 
-
+* Monodraw (assuming I acquire a newer Mac)
+* RexEDIT
+* [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/): a text file + calendar.
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
