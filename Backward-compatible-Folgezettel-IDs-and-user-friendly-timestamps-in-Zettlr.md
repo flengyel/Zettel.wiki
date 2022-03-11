@@ -12,7 +12,7 @@ Note: filenames and Zettel IDs will continue to be generated using the "Pattern 
 
 
 ### Example IDs
-* The ID format I currently use is a dot-delimited Folgezettel ID with timestamp. Example ```0.1.0.22.0305.1829```. See [[0.1.22.0305.1829 ID Format]] for details. The Folgezettel portion of this ID is ```0.1```. The timestamp portion is ```22.0305.1829```.
+* The ID format I currently use is a dot-delimited Folgezettel ID with timestamp. Example ```0.1.0.22.0305.1829```. See [[0.1.0.22.0305.1829 ID Format]] for details. The Folgezettel portion of this ID is ```0.1```. The timestamp portion is ```22.0305.1829```.
 * Combined Folgezettel with timestamp: ```0a1_202202221123```. The underscore is used to separate the Folgezettel portion from the generated timestamp. 
 * Another combined Folgezettel with timestamp: ```0a1.202202221123```. The period is used to separate the Folgezettel portion from the generated timestamp. 
 * More readable timestamps: ```2022.0225.2239```. Here periods are used to separate the year, month and day, and hours and minutes into groups of four digits each. This is the automatically generated timestamp--there is no need to use ctrl-R to change the name of the file to match the generated ID. 
