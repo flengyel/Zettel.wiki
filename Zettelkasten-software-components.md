@@ -20,3 +20,9 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
+
+My Zettlr modifications are more or less settled. For exporting to LaTeX or to pdflatex, I modified Zettlr's default export files.
+
+[[export.latex.yaml]]
+
+[[export.pdf.yaml]]
