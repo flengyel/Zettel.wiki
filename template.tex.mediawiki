@@ -409,7 +409,7 @@
  $if(csquotes)$
  \usepackage{csquotes}
  $endif$ 
-
+  
  $if(title)$
  \title{$title$$if(thanks)$\thanks{$thanks$}$endif$}
  $endif$
@@ -437,8 +437,8 @@
  $if(logo)$
  \logo{\includegraphics{$logo$}}
  $endif$
- $endif$ 
-
+ $endif$   
+  
  \begin{document}
  $if(has-frontmatter)$
  \frontmatter
@@ -454,11 +454,11 @@
  $abstract$
  \end{abstract}
  $endif$
- $endif$  
-
+ $endif$   
+  
  $for(include-before)$
- $include-before$  
-
+ $include-before$    
+   
  $endfor$
  $if(toc)$
  $if(toc-title)$
@@ -494,7 +494,7 @@
  \mainmatter
  $endif$
  $body$ 
-
+   
  $if(has-frontmatter)$
  \backmatter
  $endif$
@@ -515,7 +515,7 @@
  $if(beamer)$
  \end{frame}
  $endif$ 
-
+   
  $endif$
  $endif$
  $if(biblatex)$
@@ -527,10 +527,10 @@
  $else$
  \printbibliography$if(biblio-title)$[title=$biblio-title$]$endif$
  $endif$ 
-
+   
  $endif$
  $for(include-after)$
  $include-after$ 
-
+   
  $endfor$
  \end{document} 
