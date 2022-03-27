@@ -14,9 +14,8 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 * [SageMath](https://SageMath.org) 9.5, compiled from source + Jupyter notebooks
 * Scrivener 3.0 
 * [WinEDT 10](https://winedt.com)  A LaTeX editor.
-* Monodraw (assuming I acquire a newer Mac)
-* [REXPaint](https://www.gridsagegames.com/rexpaint/) ASCII Art Editor
-* [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/): a text file + calendar.
+
+* A calendar and a text file: [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/)
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
