@@ -29,4 +29,4 @@ My Zettlr modifications are more or less settled. For exporting to LaTeX or to p
 
 These modifications required modification of the Pandoc template.tex file. Here's mine: [template.tex](https://github.com/flengyel/Zettel/blob/main/template.tex)
 
-And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file is adapted from 
+And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com. 
