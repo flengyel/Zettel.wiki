@@ -26,3 +26,7 @@ My Zettlr modifications are more or less settled. For exporting to LaTeX or to p
 [[export.latex.yaml]]
 
 [[export.pdf.yaml]]
+
+These modifications required modification of the Pandoc template.tex file. Here's mine:
+
+[[template.tex]]
