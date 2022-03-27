@@ -27,6 +27,6 @@ My Zettlr modifications are more or less settled. For exporting to LaTeX or to p
 
 [[export.pdf.yaml]]
 
-These modifications required modification of the Pandoc template.tex file. Here's mine:
+These modifications required modification of the Pandoc template.tex file. Here's mine: [template.tex](https://github.com/flengyel/Zettel/blob/main/template.tex)
 
-[[template.tex]]
+And here's the LaTeX style file of every LaTeX color I could find: [   ]()
