@@ -20,5 +20,3 @@ Terminological troubles beset the account of note categories in the English tran
 Previously I included an index of ten top-level categories with links to entry points, and some remarks on workflow, but I decided to remove the index. Each category corresponds to a note (a category note) that other notes link to. The index links to each category note. Within Zettlr, the notes that link to the currently viewed are visible in the "Related notes" pane. 
 
 The ten categories were chosen with the expectation that they would fail sooner or later to properly classify new notes. The workflow is to find a related place within the graph of notes, and continue anyway. The new note can be back-linked from other notes as if it were a top-level category note. It should also be added to the index as an entry point.
-
-But to say more than this is more than I care to reveal.
