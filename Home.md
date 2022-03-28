@@ -1,6 +1,6 @@
 # Software components and configuration notes
 
-This wiki will document the software components of my Zettelkasten, and will include some software configuration notes, definitions of terms, and references to the literature. Time permitting, I will attempt to impose a sensible order on what follows, after innumerably many drafts. 
+
 
 ## [[Backward-compatible Folgezettel IDs and user-friendly timestamps in Zettlr]] 
 
