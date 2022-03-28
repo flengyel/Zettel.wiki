@@ -19,7 +19,7 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
 
-My Zettlr modifications are more or less settled. For exporting to LaTeX or to pdflatex, I modified Zettlr's default export files.
+My Zettlr modifications are more or less settled. For exporting to LaTeX or to pdflatex, I modified Zettlr's default export files. These can be modified in Zettlr through File --> Preferences --> Asset Manager.
 
 [[export.latex.yaml]] Also see https://github.com/flengyel/Zettel/blob/main/export.latex.yaml
 
