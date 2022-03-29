@@ -13,7 +13,7 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 * [SageMath](https://SageMath.org) 9.5, compiled from source + Jupyter notebooks
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
 * [WinEDT 10](https://winedt.com)  A LaTeX editor.
-* [Zettel Notes](https://znotes.thedoc.eu.org/) For Android (but better than anything available for iOS).
+* [Zettel Notes](https://znotes.thedoc.eu.org/) For Android (superior to anything available for iOS).
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
