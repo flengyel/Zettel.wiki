@@ -7,7 +7,7 @@
 The latest version of the backward-compatible Folgezettel IDs for Zettlr is here.
 
 ## [[Zettelkasten software components]] 
-There are many ways to implement a digital Zettelkasten. An inventory of the software components and configuration files I use is available [[Zettelkasten software components | here]].
+There are many ways to implement a digital Zettelkasten. An inventory of the software components and configuration files I use is available at [[Zettelkasten software components]].
 
 ## [[From Fleeting Notes to Project Notes]] 
 
