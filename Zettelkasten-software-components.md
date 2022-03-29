@@ -8,9 +8,8 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 
 ## Additional software components
 
-* [Zettel Notes](https://znotes.thedoc.eu.org/) My favorite mobile Zettelkast app. For Android (but better than anything available for iOS).
-* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (wacom cintiq or iPad) with a stylus.
-* A Cornell Notes Template SVG file for use with Stylus Labs Write, available at https://github.com/flengyel/CornellNotesTemplate
+* [Zettel Notes](https://znotes.thedoc.eu.org/) For Android (but better than anything available for iOS).
+* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate.
 * [SageMath](https://SageMath.org) 9.5, compiled from source + Jupyter notebooks
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
 * [WinEDT 10](https://winedt.com)  A LaTeX editor.
