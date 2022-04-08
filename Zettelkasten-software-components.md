@@ -20,9 +20,9 @@ The software components don't configure themselves--some work is needed.
 
 My Zettlr modifications are more or less settled. For exporting to LaTeX or to pdflatex, I modified Zettlr's default export files. These can be modified in Zettlr through File --> Preferences --> Asset Manager.
 
-[export.latex.yaml](https://github.com/flengyel/Zettel/blob/main/export.latex.yaml)
+[export.latex.yaml](https://raw.githubusercontent.com/flengyel/Zettel/blob/main/export.latex.yaml)
 
-[export.pdf.yaml](https://github.com/flengyel/Zettel/blob/main/export.pdf.yaml)
+[export.pdf.yaml](https://raw.githubusercontent.com/flengyel/Zettel/blob/main/export.pdf.yaml)
 
 These modifications required a few changes to the Pandoc template.tex file. Here's mine: [template.tex](https://github.com/flengyel/Zettel/blob/main/template.tex). This template was adapted from https://github.com/jgm/pandoc/blob/master/data/templates/default.latex. Now of course my template is behind Pandoc's latest default LaTeX template and probably should be updated.
 
