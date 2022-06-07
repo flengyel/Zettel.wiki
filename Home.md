@@ -13,7 +13,7 @@ There are many ways to implement a digital Zettelkasten. An inventory of the sof
 
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens. This is a lightly modified copy of an article originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post is CC BY-SA 4.0 (I'm the author), as is this wiki. 
 
-Since From _Fleeting Notes to Project Notes_ was published, you might find that other writers on the web will paraphrase portions of the article without attribution.  While my attitude toward other people's work isn't so casual, anyone writing on the web should be aware that anything worth appropriating without attribution probably will be. The instances so far haven't been worth pursuing. Now I take the unattributed reuse of several of my works around the web on more than one occasion over the years as a positive development. It indicates that more of my work is worth registering with the Copyright and Trademark Office.
+Since From _Fleeting Notes to Project Notes_ was published, you might find that other writers on the web will paraphrase portions of the article without attribution.  While my attitude toward other people's work isn't so casual, anyone writing on the web should be aware that anything worth appropriating without attribution probably will be. The instances so far haven't been worth pursuing. Now I take the unattributed use of several of my works around the web on more than one occasion over the years as a positive development. It indicates that more of my work is worth registering with the Copyright and Trademark Office.
 
 
 ## [[Extremely personal matters]]
