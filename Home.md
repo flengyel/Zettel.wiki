@@ -19,7 +19,15 @@ Since _From Fleeting Notes to Project Notes_ was published, you might find that 
 
 Previously this wiki included a sample table of contents (TOC) note with 10 "top-level" categories, each of which was assigned a link within the index to a "category note."  Under the link to the category note (within the TOC) were a few links to representative notes, and each of those notes linked back to the category note. The TOC and category notes were assigned special identifiers to make them easy to locate.  
 
-Within [Zettlr](https://zettlr.org), the notes that link to the currently viewed note are visible in the "Related files" pane. This is how category notes work within Zettlr:  the notes assigned to a category (there may be more than one) are provided with a link back to the corresponding category note. By visiting a category note, the notes assigned to that category are visible in the "Related files" pane. The ten top-level categories were chosen with the expectation that they would fail sooner or later to properly classify new notes. The workflow is to find a somewhat related place within the graph of notes, add a new category-note, link this to a top-level category, and then add the new note under the new category note, and continue. The new category note can be back-linked from related notes as if it were a top-level category note and it can be linked from the TOC as another entry point into the Zettelkasten. This contributes to what Luhmann called "internal ramification."
+Within [Zettlr](https://zettlr.org), the notes that link to the currently viewed note are visible in the "Related files" pane. This is how category notes work within Zettlr:  the notes assigned to a category (there may be more than one) are provided with a link back to the corresponding category note. By visiting a category note, the notes assigned to that category are visible in the "Related files" pane. The ten top-level categories were chosen with the expectation that they would fail sooner or later to properly classify new notes. 
+
+The workflow is as follows. 
+1. find a somewhat related place within the graph of notes; 
+2. add a new category-note at that place; 
+3. link the new category note back to one or more category notes, one or more of which may be top-level category notes; and, 
+4. add the new note under the new category note added in step 2. 
+
+The new category note can be back-linked from related notes as if it were a top-level category note, and it can be linked from the TOC or from back-linked category notes as another entry point into the Zettelkasten. This procedure contributes to what Luhmann called "internal ramification."
 
 However, after being reminded that "[most people who write about note-taking don’t seem particularly accomplished in their own fields](https://notes.andymatuschak.org/zUMFE66dxeweppDvgbNAb5hukXzXQu8ErVNv)," I decided to remove some of the documentation and to write about this subject only occasionally. Potential exposure to the charge of not "having a serious context of use" is to be avoided. The deleted and cut pages are now [Pythagorean secrets](https://plato.stanford.edu/entries/pythagoras/#PytWayLif). 
 
