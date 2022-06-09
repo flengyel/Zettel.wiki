@@ -24,7 +24,7 @@ Within [Zettlr](https://zettlr.org), the notes that link to the currently viewed
 The workflow is as follows. 
 1. find a somewhat related place within the graph of notes; 
 2. add a new category-note at that place; 
-3. link the new category note back to one or more category notes, one or more of which may be top-level category notes; and, 
+3. link the new category note back to one or more category (or top-level category) notes; and, 
 4. add the new note under the new category note added in step 2. 
 
 The new category note can be back-linked from related notes as if it were a top-level category note, and it can be linked from the TOC or from back-linked category notes as another entry point into the Zettelkasten. This procedure contributes to what Luhmann called "internal ramification."
