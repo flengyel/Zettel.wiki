@@ -24,6 +24,30 @@ My Zettlr modifications are more or less settled. For exporting to LaTeX or to p
 
 [export.pdf.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.pdf.yaml)
 
-These modifications required a few changes to the Pandoc template.tex file. Here's mine: [template.tex](https://raw.githubusercontent.com/flengyel/Zettel/main/template.tex). This template was adapted from https://github.com/jgm/pandoc/blob/master/data/templates/default.latex. Now of course my template is behind Pandoc's latest default LaTeX template and probably should be updated.
+These modifications required a few changes to the Pandoc template.tex file. Here's mine: [template.tex](https://raw.githubusercontent.com/flengyel/Zettel/main/template.tex). This template was adapted from https://github.com/jgm/pandoc/blob/master/data/templates/default.latex. There are two modifications.
+
+1. The first modification occurs immediately after the following two lines.
+
+> usepackage{beamerarticle} % needs to be loaded first    
+> $endif$  
+> % MODIFICATIONS FOR ZETTLR BY FL 2022/06/26  
+> \usepackage{tabularray}  
+> \UseTblrLibrary{amsmath}  
+> \usepackage{amssymb,amsthm}  
+> %\usepackage{amsmath,amssymb}  
+> % (END OF MODIFICATIONS FOR ZETTLR BY FL)  
+
+2. The second modification occurs immediately after the following two lines.
+
+> $header-includes$  
+> $endfor$  
+> % MODIFICATIONS FOR ZETTLR BY FL 2022/06/26  
+> $if(more-header-includes)$    
+> $for(more-header-includes)$  
+> $more-header-includes$  
+> $endfor$  
+> $endif$  
+> % (END OF MODIFICATIONS FOR ZETTLR BY FL 2022/06/26)  
+
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
