@@ -1,7 +1,7 @@
 There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (it might as well be Windows XP), which has constrained my software choices. As of June 7, 2022 the software components of my digital Zettelkasten are the following.
 
-* [Zettlr](https://zettlr.com) 2.2.6 + additional configuration
-* [Pandoc](https://pandoc.org/) 2.16.1 (bundled with Zettlr)
+* [Zettlr](https://zettlr.com) 2.3.0 + additional configuration; see below
+* [Pandoc](https://pandoc.org/) 2.19 (no longer bundled with Zettlr)
 * [MiKTeX](https://miktex.org/) 22.1
 * [Zotero](https://www.zotero.org/) 6.0.8
 * [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.1
