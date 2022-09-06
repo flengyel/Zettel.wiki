@@ -15,5 +15,5 @@ Terminological troubles beset the account of note categories in the English tran
 
 
 ## [[subreddit r/Zettelkasten considered harmful]]
-Ten days after an attempt to explain how my IDs worked to a user who persisted in some mischaracterizations on r/Zettelkasten, a moderator chimed in with an unhelpful and peremptory comment. After that I decided to remove all of my posts from that subredit and not to participate there or do anything that might help them.
+Ten days after an attempt to explain how my IDs worked to a user who persisted in some mischaracterizations on r/Zettelkasten, a moderator chimed in with an unhelpful and peremptory comment. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
 
