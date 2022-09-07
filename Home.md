@@ -15,5 +15,6 @@ Terminological troubles beset the account of note categories in the English tran
 
 
 ## [[subreddit r/Zettelkasten considered harmful]]
-Ten days after an attempt to explain my IDs worked to an obdurate user on r/Zettelkasten, an officious moderator chimed in with an unhelpful and peremptory comment. This is ten days after everyone had moved on. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
+After a few attempts to explain my IDs to an obdurate user on r/Zettelkasten, an officious moderator chimed in with an unhelpful and peremptory comment ten days after everyone had moved on. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
 
+Have I then exposed my character as prickly and thin-skinned? Perhaps. The discussion at r/Zettelkasten is of variable quality.  
