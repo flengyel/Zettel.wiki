@@ -54,8 +54,9 @@ The template file is installed in my own TEXMF directory. For reference, the loc
 
 Your LaTeX system will need to know about your TEXMF directory. In the MiKTeX console--I use MiKTeX,
 you can add this directory and update its database through the following screen:
-
  
 ![TEXMF directories](https://github.com/flengyel/Zettel/blob/main/MYTEXMFdirectories.JPG)
+
+See https://miktex.org/kb/texmf-roots#:~:text=Start%20MiKTeX%20Console%20and%20open,created%20earlier%20(step%201).
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
