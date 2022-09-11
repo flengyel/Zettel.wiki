@@ -15,6 +15,6 @@ Terminological troubles beset the account of note categories in the English tran
 
 
 ## [[subreddit r/Zettelkasten considered harmful]]
-After a few attempts to explain my IDs to an obdurate user on r/Zettelkasten, a moderator chimed in with officious, puerile and peremptory supercilious snot ten days after everyone had moved on. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
+After a few attempts to explain my IDs to an obdurate user on r/Zettelkasten, an officious, peremptory moderator chimed in with a rope of puerile supercilious snot ten days after everyone had moved on. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
 
 Have I then exposed my character as prickly and thin-skinned? Perhaps. The discussion at r/Zettelkasten is of variable quality.  
