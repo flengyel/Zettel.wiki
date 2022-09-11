@@ -8,12 +8,11 @@ There are many ways to implement a digital Zettelkasten. I happen to be using a 
 
 ## Additional software components
 
-* A calendar and a text file: [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/)
+* A calendar ~and a text file~: [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/). Timeboxing beats to-do lists. 
 * [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate.
 * [SageMath](https://SageMath.org) 9.6, compiled from source + Jupyter notebooks
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
 * [WinEDT 10](https://winedt.com)  A LaTeX editor.
-* [Zettel Notes](https://znotes.thedoc.eu.org/) For Android (superior to anything available for iOS).
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
@@ -48,6 +47,15 @@ These modifications required a few changes to the Pandoc template.tex file. Here
 > $endfor$  
 > $endif$  
 > % (END OF MODIFICATIONS FOR ZETTLR BY FL 2022/06/26)  
+
+The template file is installed in my own TEXMF directory. For reference, the location is
+
+```C:\Users\fleng\mytexmf\tex\latex\templates\template.tex```
+
+Your LaTeX system will need to know about your TEXMF directory. In the MiKTeX console--I use MiKTeX,
+you can add this directory and update its database through the following screen:
+
+ 
 
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
