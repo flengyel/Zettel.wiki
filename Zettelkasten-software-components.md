@@ -1,18 +1,19 @@
-There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (it might as well be Windows XP), which has constrained my software choices. As of June 7, 2022 the software components of my digital Zettelkasten are the following.
+There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (it might as well be Windows XP), which has constrained my software choices. As of September 12, 2022 the software components of my digital Zettelkasten are the following.
 
 * [Zettlr](https://zettlr.com) 2.3.0 + additional configuration; see below
 * [Pandoc](https://pandoc.org/) 2.19 (no longer bundled with Zettlr)
 * [MiKTeX](https://miktex.org/) 22.1
-* [Zotero](https://www.zotero.org/) 6.0.8
-* [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.1
+* [Zotero](https://www.zotero.org/) 6.0.13
+* [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.23
 
 ## Additional software components
 
 * A calendar ~and a text file~: [Prof Jeff Huang's scalable productivity system](https://jeffhuang.com/productivity_text_file/). Timeboxing beats to-do lists. 
-* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate.
-* [SageMath](https://SageMath.org) 9.6, compiled from source + Jupyter notebooks
+* [SageMath](https://SageMath.org) 9.6, compiled from source + Jupyter notebooks. [[SageMath 9.6 compilation notes]]
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
-* [WinEDT 10](https://winedt.com)  A LaTeX editor.
+* [WinEDT 10](https://winedt.com)  My favorite LaTeX editor.
+* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate.
+
 
 ## Zettlr configuration files
 The software components don't configure themselves--some work is needed. 
