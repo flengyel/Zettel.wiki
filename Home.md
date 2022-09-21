@@ -13,7 +13,7 @@ There are many ways to implement a digital Zettelkasten. An inventory of the sof
 
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens. This is a lightly modified copy of an article originally posted at [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post is CC BY-SA 4.0 (I'm the author), as is this wiki. 
 
-UPDATE: I prefer the terms _Source Note_ and _Point Note_ of Professor Dan Allosso to the terms _Literature Note_ and _Permanent Note_ of Sönke Ahrens. 
+UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allosso](https://minnstate.pressbooks.pub/write/) to the terms _Literature Note_ and _Permanent Note_ of Sönke Ahrens. 
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
 ## [[subreddit r/Zettelkasten considered harmful]]
