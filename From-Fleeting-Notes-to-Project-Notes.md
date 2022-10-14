@@ -73,7 +73,7 @@ I wish to thank Bob Doto for professional editorial assistance and encouragement
 
 ## Non-Acknowledgment.
 
-After Bob Doto assisted with editorial changes to this note, he has gone on to write a series of articles on the terminology of Arhens that reference his own work.
+After Bob Doto assisted with editorial changes to this note, he wrote a series of articles on the terminology of Ahrens that reference his own work.
 
 # References
 Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. North Charleston, SC: CreateSpace.
