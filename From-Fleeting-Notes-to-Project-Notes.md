@@ -66,7 +66,9 @@ Zettels are permanent notes, but not conversely. Moreover, neither Zettels nor L
 ## Project notes
 Project Notes are mentioned by Ahrens in four places (Ahrens, 42, 45, 46, 71). These notes don’t have a standard format and reside outside the Zettelkasten for writing projects that make use of the Zettelkasten (Ahrens, 23).
 
-**Acknowledgements.** I wish to thank @taurusnoises for professional editorial assistance and encouragement. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
+**Acknowledgements.** I wish to thank Bob Doto for professional editorial assistance and encouragement. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
+
+**non-Acknowledgment.** After Bob Doto assisted with editorial changes to this note, he has since written a series of articles on the terminology of Arhens that reference his own work.
 
 # References
 Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. North Charleston, SC: CreateSpace.
