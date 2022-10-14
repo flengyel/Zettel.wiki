@@ -69,7 +69,7 @@ Project Notes are mentioned by Ahrens in four places (Ahrens, 42, 45, 46, 71). T
 
 ## Acknowledgement
 
-I wish to thank Bob Doto for professional editorial assistance and encouragement. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
+I wish to thank Bob Doto for professional editorial assistance and encouragement. He offered his assistance, he said, to have somewhere to refer people who were puzzled by the terms Ahrens uses. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
 
 ## Non-Acknowledgment.
 
