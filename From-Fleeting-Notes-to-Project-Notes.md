@@ -71,9 +71,9 @@ Project Notes are mentioned by Ahrens in four places (Ahrens, 42, 45, 46, 71). T
 
 I wish to thank @taurusnoises for professional editorial assistance and encouragement. He offered his assistance, he said, to have somewhere to refer people who were puzzled by the terms Ahrens uses. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
 
-## Non-Acknowledgment
+## CC BY-SA 4.0 Acknowledgment
 
-The aforementioned editor subsequently wrote a series of articles on the terminology of Ahrens that reference his own work. Perhaps this subsequent work is developed so far beyond the collaborative work here that it would seem silly to dignify it with a citation. My interest is to note that Internet authors elsewhere may not adhere to citation norms, including norms adopted by parts of the Internet, implicit in the Creative Commons Attribution licenses such as the CC BY-SA 4.0, under which my writing is distributed here. I have no desire to promote any of my own writing on this subject, offer instruction on it or become known for it. But now I am more careful with work that I consider significant.
+The aforementioned editor subsequently wrote a series of articles on the terminology of Ahrens that reference his own work. 
 
 # References
 Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. North Charleston, SC: CreateSpace.
