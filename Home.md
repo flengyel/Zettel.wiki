@@ -16,7 +16,3 @@ Terminological troubles beset the account of note categories in the English tran
 UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allosso](https://minnstate.pressbooks.pub/write/) to the terms _Literature Note_ and _Permanent Note_ of Sönke Ahrens. 
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
-## [[subreddit r/Zettelkasten considered harmful]]
-After a few attempts to explain my IDs to a user on r/Zettelkasten, a peremptory moderator chimed in with a puerile rope of supercilious snot ten days after everyone had moved on. After that I decided to remove all of my posts from r/Zettelkasten and not to participate there again or do anything that might help them.
-
-Have I then exposed my character as prickly and thin-skinned? Perhaps. The discussion at r/Zettelkasten is of variable quality.  
