@@ -1,9 +1,6 @@
 # Software components and configuration notes
 
 
-
-## [[Backward-compatible Folgezettel IDs and user-friendly timestamps in Zettlr]] 
-
 The latest version of the backward-compatible Folgezettel IDs for Zettlr is here.
 
 ## [[Zettelkasten software components]] 
