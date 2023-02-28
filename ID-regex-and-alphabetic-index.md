@@ -12,7 +12,7 @@ This says, "at least two dot-delimited nonempty sequences of alphanumeric charac
 
 The alphabetic index appears at the beginning of the file pane in Zettlr (the file explorer in Obsidian).
 
-Note that the IDs satisfy the ID regex. The first H1 header of each note follows the Zettel format template.
+Note that the IDs satisfy the ID regex. The first H1 header of each note follows the [Zettel format template](https://github.com/flengyel/Zettel).
 
 >\# 0000.0000.0000 INDEX  
 > \# 0000.0000.0ABC A-B-C  
