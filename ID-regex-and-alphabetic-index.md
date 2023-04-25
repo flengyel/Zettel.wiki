@@ -6,7 +6,7 @@ My Zettel IDs are alphanumeric and satisfy the following regex:
 
 This says, "at least two dot-delimited nonempty sequences of alphanumeric characters each of length at most four, followed by a sequence of consisting of one digit followed by three alphanumeric characters." This regex was chosen after some experimentation. One consideration was to avoid matching non-ID text in any document.
 
-In Zettlr, the regex replaces the default regex in Preferences --> Zettelkasten --> ID regular expression. In the same Preferences page, the "Pattern used to create new IDs" becomes `%Y.%M%D.%h%m`. The generated IDs are overwritten in practice.
+In Zettlr, the regex replaces the default regex in Preferences --> Zettelkasten --> ID regular expression. In the same Preferences page, the "Pattern used to create new IDs" becomes `%Y.%M%D.%h%m`. I rename the filenames this ID pattern generates.
 
 ---
 
