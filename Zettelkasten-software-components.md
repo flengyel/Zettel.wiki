@@ -1,11 +1,11 @@
-There are many ways to implement a digital Zettelkasten. I happen to be using a Windows 10 system (it might as well be Windows XP), which has constrained my software choices. As of February 25, 2023 the software components of my digital Zettelkasten are the following.
+There are many ways to implement a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. As of February 25, 2023, the software components of my digital Zettelkasten are the following.
 
 * [Zettlr](https://zettlr.com) 2.3.0 + additional configuration; see below
 * [Pandoc](https://pandoc.org/) 2.19 (no longer bundled with Zettlr)
 * [MiKTeX](https://miktex.org/) 22.1
 * [Zotero](https://www.zotero.org/) 6.0.22
 * [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.54
-* [Obsidian](https://obsidian.md) Obsidan 1.1.15 is configured with a few community plugins to use the same default export files that Zettlr uses, as well as the same LaTeX template that both Pandoc and Zettlr use.  Sorry I don't have the time to explain how this is done.  Obsidian can rename links within notes if an ID changes and a few other nice features, but I continue to use Zettlr.
+* [Obsidian](https://obsidian.md) Obsidan 1.1.15 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this in the near future. Obsidian can rename links within notes if an ID changes and a few other nice features, but I continue to use Zettlr.
 
 ## Additional software components
 
