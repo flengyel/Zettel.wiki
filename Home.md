@@ -1,7 +1,7 @@
 # Software components and configuration notes
 
 ## [[Zettelkasten software components]] 
-There are many ways to implement a digital Zettelkasten. An inventory of the software components and configuration files I use is available at [[Zettelkasten software components]].
+There are many ways to implement a digital Zettelkasten. An inventory of my software components and configuration files is available at [[Zettelkasten software components]].
 
 ## [[From Fleeting Notes to Project Notes]] 
 
@@ -11,4 +11,4 @@ UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allo
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
 ## [[ID regex and alphabetic index]]
-It's not worth writing wall after wall of text on Zettelkasten configuration, when the result is marginal at best. 
+It's not worth writing wall after wall of text on Zettelkasten configuration when the result is marginal. 
