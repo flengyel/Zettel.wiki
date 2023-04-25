@@ -11,4 +11,4 @@ UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allo
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
 ## [[ID regex and alphabetic index]]
-It's not worth writing wall after wall of text on Zettelkasten configuration when the result is marginal. 
+It's not worth writing wall after wall of text on Zettelkasten configuration when the return on the effort is marginal. The reward for starting a Zettelkasten and settling on an index and ID format is a clearer sense of purpose, and a reduced propensity to write droning, driveling monologues.
