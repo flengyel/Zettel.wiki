@@ -6,6 +6,8 @@ My Zettel IDs are alphanumeric and satisfy the following regex:
 
 This says, "at least two dot-delimited nonempty sequences of alphanumeric characters each of length at most four, followed by a sequence of consisting of one digit followed by three alphanumeric characters." This regex was chosen after some experimentation. One consideration was to avoid matching non-ID text in any document.
 
+In Zettlr, the regex replaces the default in Settings --> Zettelkasten --> ID Regular Expression.
+
 ---
 
 ## Alphabetic index
@@ -26,7 +28,7 @@ Note that the IDs satisfy the ID regex. The first H1 header of each note follows
 > \# 0000.0000.00YZ Y-Z  
 > \# 0000.0000.0009 0-9  
 
-Here is an image in Zettlr
+Here is an image in Zettlr:
 
 ![image](https://user-images.githubusercontent.com/431946/221370292-f133d0a9-003a-4fc0-a637-db6390b2726a.png)
 
