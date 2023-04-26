@@ -5,14 +5,16 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 * [MiKTeX](https://miktex.org/) 22.1
 * [Zotero](https://www.zotero.org/) 6.0.26
 * [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.75
-* [Obsidian](https://obsidian.md) Obsidan 1.1.16 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this in the near future. Obsidian can rename links within notes if an ID changes--among other features, but I continue to use Zettlr.
+* [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
 
 ## Additional software components
 
+* [Obsidian](https://obsidian.md) Obsidan 1.1.16 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this in the near future. Obsidian can rename links within notes if an ID changes--among other features, but I continue to use Zettlr.
+* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate. I have been using this less and less--Stylus Labs Write doesn't seem to be supported.
+
+## Project-related software 
 * [SageMath](https://SageMath.org) 9.8, compiled from source + Jupyter notebooks. [[SageMath 9.6 compilation notes]]
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
-* [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
-* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate.
 
 
 ## Zettlr configuration files
