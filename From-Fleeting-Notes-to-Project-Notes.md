@@ -54,18 +54,8 @@ A Zettel is a permanent note that isn’t a literature note.  A Zettel has a sta
 
 Ahrens calls these notes “the main notes in the slip-box” in exactly one place (Ahrens, 44). Since Ahrens doesn’t provide examples of Zettels or offer a standard template for notes, I offer a template for free at [Zettel](https://github.com/flengyel/Zettel).
 
-### Malleability?
-Zettels are permanent notes, but not conversely. Moreover, neither Zettels nor Literature Notes are immutable as their name might suggest. They can be revised—however, I advise caution when revising permanent notes. There are trade-offs to be aware of. Zettels are supposed to be self-contained: revision could result in a loss of context (Ahrens 44). Since Zettels are linked to other Zettels, changing one Zettel could affect any other note connected to it, directly or indirectly. There is also the risk of obliterating history; of losing track of mistakes and dead ends to avoid; and of creating a misleading record of ever-upward progress (Ahrens, 125–127).
-
-> […] our culture is focused on success and how we neglect the important lessons from failure (Burkeman 2013).  
-(Ahrens, 125)
-
-> It is very good to know what has already proven not to work if we try to develop new ideas that do work.  
-(Ahrens, 127)
-
 ## Project notes
 Ahrens mentions Project Notes in four places (Ahrens, 42, 45, 46, 71). These notes don’t have a standard format and reside outside the Zettelkasten for writing projects that use the Zettelkasten (Ahrens, 23).
-
 
 ## Acknowledgement
 
