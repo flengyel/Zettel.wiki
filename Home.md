@@ -11,4 +11,4 @@ UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allo
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
 ## [[ID regex and alphabetic index]]
-A sense of purpose is the reward for starting a Zettelkasten and (eventually) settling on an index and ID format. Writing walls of text on Zettelkasten configuration is counterproductive.
+It took a while to settle on an index and ID format. 
