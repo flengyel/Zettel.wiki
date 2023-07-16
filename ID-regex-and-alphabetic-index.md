@@ -1,4 +1,4 @@
-# # ZKID.0.23.0225 ID format
+# ZKID.0.23.0225 ID format
 
 My Zettel IDs are alphanumeric and satisfy the following regex:
 
