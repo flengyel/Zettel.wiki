@@ -3,8 +3,7 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 * [Zettlr](https://zettlr.com) 3.0.0 + additional configuration; see below.
 * [Pandoc](https://pandoc.org/) 2.19 
 * [MiKTeX](https://miktex.org/) 22.1
-* [Zotero](https://www.zotero.org/) 6.0.27
-* [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) 6.7.120
+* [Zotero](https://www.zotero.org/) 6.0.27 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.120
 * [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
 
 ## Additional software components
@@ -22,6 +21,8 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 The software components don't configure themselves--some work is needed. 
 
 My Zettlr modifications are more or less settled for exporting to LaTeX or PDFLatex, for which I modified Zettlr's default export files. These can be modified in Zettlr through File --> Preferences --> Asset Manager.
+
+Note: the `export.*.yaml` files have been superseded in Zettlr 3.0.0, but they will still work.
 
 [export.latex.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.latex.yaml)
 
