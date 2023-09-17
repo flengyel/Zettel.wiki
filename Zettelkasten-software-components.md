@@ -9,13 +9,13 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 
 ## Additional software components
 
-* [Obsidian](https://obsidian.md) Obsidian 1.4.13 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this in the near future. Obsidian has become less useful to me since Zettlr 3.0.0, which will update links if a filename changes. Obsidian has a few community plugins that will identify files with broken links and orphaned files.
-* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom Cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate. I have been using this less and less--Stylus Labs Write doesn't seem to be supported.
+* [Obsidian](https://obsidian.md) Obsidian 1.4.13 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this shortly. Obsidian has become less useful to me since Zettlr 3.0.0, which will update links if a filename changes. Obsidian has a few community plugins for identifying files with broken links and orphaned files.
+* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom Cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate. I have been using this less and less--Stylus Labs Write doesn't seem supported.
 
 ## Project-related software 
 * [SageMath](https://SageMath.org) 9.8, compiled from source + Jupyter notebooks. [[SageMath 9.6 compilation notes]]
-* [Visual Studio Code)(https://code.visualstudio.com/) Indispensable for programming.
-* [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) 
+* [Visual Studio Code](https://code.visualstudio.com/) Indispensable for programming.
+* [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) This may fall off the list. I hardly use Scrivener.
 
 
 ## Zettlr configuration files
