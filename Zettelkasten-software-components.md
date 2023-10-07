@@ -57,6 +57,8 @@ The template file is installed in my own TEXMF directory. For reference, the loc
 
 ```C:\Users\fleng\mytexmf\tex\latex\templates\template.tex```
 
+## LaTeX + Zettlr Integration Notes
+
 Your LaTeX system will need to know about your TEXMF directory. In the MiKTeX console--I use MiKTeX,
 you can add this directory and update its database through the following screen:
  
@@ -65,3 +67,19 @@ you can add this directory and update its database through the following screen:
 See [Your own TEXMF root directories](https://miktex.org/kb/texmf-roots#:~:text=Start%20MiKTeX%20Console%20and%20open,created%20earlier%20(step%201)). Also see this [StackExchange question and answer](https://tex.stackexchange.com/questions/69483/create-a-local-texmf-tree-in-miktex). StackExchange is the definitive repository of software documentation on the web, bar none. That includes vendor documentation. (This is an exaggeration.)
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
+
+## YAML Header Snippet
+
+Zettlr can partially automate the inclusion of a YAML header in your Zettels. Add the following to 
+
+`File -> Preferences -> Assets Manager -> Snippets`
+
+```yaml
+---
+title: "${1:FZID}.0.$CURRENT_YEAR_SHORT.$CURRENT_MONTH$CURRENT_DATE ${2:title}"
+reference-section-title: References
+---
+# ${1:FZID}.0.$CURRENT_YEAR_SHORT.$CURRENT_MONTH$CURRENT_DATE ${2:title}
+
+$0
+```
