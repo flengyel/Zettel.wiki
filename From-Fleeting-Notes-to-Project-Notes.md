@@ -1,4 +1,4 @@
-<small>NOTE: this is an archived copy of an article first posted on [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post&mdash;as is this revised copy&mdash;is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) by Florian Lengyel (I'm the author). 
+<small>NOTE: this is a revised and archived copy of an article first posted on [Zettelkasten.de](https://zettelkasten.de/posts/concepts-sohnke-ahrens-explained/). The post&mdash;as is this revised copy&mdash;is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) by Florian Lengyel (I'm the author). 
 
 Terminological troubles beset the account of note categories in the English translation of _How To Take Smart Notes_ by Sönke Ahrens (Ahrens 2017). This review aims to settle the record.
 
