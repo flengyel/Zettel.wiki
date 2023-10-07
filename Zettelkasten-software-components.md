@@ -8,7 +8,7 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 
 ## Additional software components
 
-* [Obsidian](https://obsidian.md) Obsidian 1.4.13 is configured with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this shortly. Obsidian has become less useful to me since Zettlr 3.0.0, which will update links if a filename changes. Obsidian has a few community plugins for identifying files with broken links and orphaned files.
+* [Obsidian](https://obsidian.md) I configured Obsidian 1.4.13 with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this. Obsidian has become less useful to me as of Zettlr 3.0.0, which will update links if a filename changes. Obsidian has a few community plugins for identifying files with broken links and orphaned files. However, for compatibility with Zettlr and Obsidian, the [Zettel template](https://github.com/flengyel/Zettel) now includes a YAML header.
 * [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom Cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate. I have been using this less and less--Stylus Labs Write doesn't seem supported.
 
 ## Project-related software 
