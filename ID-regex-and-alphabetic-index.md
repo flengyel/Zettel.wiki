@@ -30,8 +30,8 @@ Note that the IDs satisfy the ID regex. The first H1 header of each note follows
 
 Some sample H1 headers from my own Zettelkasten
 
-> \# LTeX.2e.0.22.0407 Mike Shulman's twocell code
-> \# LTeX.2f.0.2022.0411 Modifying tabularray +bmatrix with environ
-> \# Math.0.23.0208 A homeomorphism with Baire space
-> \# Math.3f.0.22.0719 Lebesgue Covering Lemma
-> \# LoRa.2c2b.1a.0.23.0525 Flashing the Nano G1 Explorer
+> \# LTeX.2e.0.22.0407 Mike Shulman's twocell code  
+> \# LTeX.2f.0.2022.0411 Modifying tabularray +bmatrix with environ  
+> \# Math.0.23.0208 A homeomorphism with Baire space  
+> \# Math.3f.0.22.0719 Lebesgue Covering Lemma  
+> \# LoRa.2c2b.1a.0.23.0525 Flashing the Nano G1 Explorer  
