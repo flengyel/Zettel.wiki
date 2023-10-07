@@ -68,6 +68,4 @@ This article was cited in a series of articles on the terminology of Ahrens unti
 # References
 Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. North Charleston, SC: CreateSpace.
 
-Burkeman, Oliver. 2012. The Antidote: Happiness for People Who Can’t Stand Positive Thinking. New York: Faber and Faber.
-
 Schmidt, Johannes F.K. 2013. “Der Nachlass Niklas Luhmanns – eine erste Sichtung: Zettelkasten und Manuskripte.” Soziale Systeme 19 (1): 167–83.
