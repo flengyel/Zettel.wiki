@@ -3,7 +3,7 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 * [Obsidian](https://obsidian.md) 1.6.7 + additional configuration; see below. 
 * [Pandoc](https://pandoc.org/) 2.19 
 * [MiKTeX](https://miktex.org/) 22.1
-* [Zotero](https://www.zotero.org/) 6.0.36 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.120
+* [Zotero](https://www.zotero.org/) 6.0.36 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.240
 * [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
 
 ## Project-related software 
