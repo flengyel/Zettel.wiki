@@ -70,7 +70,9 @@ The template file is installed in my own TEXMF directory. For reference, the loc
 
 ```C:\Users\fleng\mytexmf\tex\latex\templates\template.tex```
 
-## LaTeX + Zettlr Integration Notes
+The modified Pandoc export defaults files need to refer to the new template, which belongs in your TEXMF directory, the configuration of which follows.
+
+## LaTeX Integration Notes
 
 Your LaTeX system will need to know about your TEXMF directory. In the MiKTeX console--I use MiKTeX,
 you can add this directory and update its database through the following screen:
