@@ -25,6 +25,16 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 8. Templater, version 2.8.0. An essential plugin for defining the Zettel template and adding annotations to Wikilinks. Beware: updating Templater erases your template key shortcuts.
 9. TikzJax, version 0.52. It seems promising, but it hasn't worked for me yet.
 
+### Obsidian Templater templates
+
+I now use two Templater templates, one to create a skeletal note with the requisite YAML header and markdown subsections and one to append a title to a Wikilink while preserving the line containing the Wikilink.
+
+The New File Template is available at [NewFileTemplate.md](https://raw.githubusercontent.com/flengyel/Zettel/main/NewFileTemplate.md).
+
+The Wikilink Title template is available at [WikilinkTitle.md](https://raw.githubusercontent.com/flengyel/Zettel/main/WikilinkTitle.md).
+
+### Pandoc defaults files
+
 I have modified the arguments in the Enhancing Export plugin, version 1.10.8, to refer to modified defaults files I borrowed from my former Zettlr configuration. 
 
 [export.latex.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.latex.yaml)
@@ -71,10 +81,3 @@ See [Your own TEXMF root directories](https://miktex.org/kb/texmf-roots#:~:text=
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
 
-## Templater templates
-
-I now use two Templater templates, one to create a skeletal note with the requisite YAML header and markdown subsections and one to append a title to a Wikilink while preserving the line containing the Wikilink.
-
-The New File Template is available at [NewFileTemplate.md](https://raw.githubusercontent.com/flengyel/Zettel/main/NewFileTemplate.md).
-
-The Wikilink Title template is available at [WikilinkTitle.md](https://raw.githubusercontent.com/flengyel/Zettel/main/WikilinkTitle.md).
