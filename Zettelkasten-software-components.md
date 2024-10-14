@@ -1,15 +1,10 @@
-There are many ways to implement a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. As of September 17, 2023, the software components of my digital Zettelkasten are the following.
+There are many ways to implement a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. As of October 13, 2024, the software components of my digital Zettelkasten are the following.
 
-* [Zettlr](https://zettlr.com) 3.0.0 + additional configuration; see below.
+* [Obsidian](https://obsidian.md) 1.6.7 + additional configuration; see below. 
 * [Pandoc](https://pandoc.org/) 2.19 
 * [MiKTeX](https://miktex.org/) 22.1
 * [Zotero](https://www.zotero.org/) 6.0.27 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.120
 * [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
-
-## Additional software components
-
-* [Obsidian](https://obsidian.md) I configured Obsidian 1.4.13 with a few community plugins to use the same default export files that Zettlr uses and the same LaTeX template that both Pandoc and Zettlr use.  Sorry, I don't have the time to explain how this is done now, but I might document this. Obsidian has become less useful to me as of Zettlr 3.0.0, which will update links if a filename changes. Obsidian is widely used and has community plugins for identifying files with broken links and orphaned files. Given this, for compatibility with Zettlr and Obsidian, the [Zettel template](https://github.com/flengyel/Zettel) now includes a YAML header.
-* [Stylus Labs Write](http://www.styluslabs.com/) For handwritten notes on a tablet (Wacom Cintiq or iPad) with a stylus. A Cornell Notes Template SVG file for use with Stylus Labs Write is available at https://github.com/flengyel/CornellNotesTemplate. I have been using this less and less--Stylus Labs Write doesn't seem supported.
 
 ## Project-related software 
 * [SageMath](https://SageMath.org) 9.8, compiled from source + Jupyter notebooks. [[SageMath 9.6 compilation notes]]
@@ -17,12 +12,20 @@ There are many ways to implement a digital Zettelkasten. I use a Windows 11 syst
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) This may fall off the list. I hardly use Scrivener.
 
 
-## Zettlr configuration files
-The software components don't configure themselves--some work is needed. 
 
-My Zettlr modifications are more or less settled for exporting to LaTeX or PDFLatex, for which I modified Zettlr's default export files. These can be modified in Zettlr through File --> Preferences --> Asset Manager.
+## Obsidian Community Plugins
 
-Note: the `export.*.yaml` files have been superseded in Zettlr 3.0.0, but they will still work.
+1. Citations, version 0.4.5.
+2. Enhancing Export, version 1.10.8. It's an odd name for a flexible Pandoc export facility. 
+3. Find orphaned files and broken links, version 1.10.1. Useful while changing Zettel formats.
+4. Front Matter Title, version 3.10.0. This plugin uses the YAML `title:` variable to display the filename for explorer, graph, search, etc." However, the title is missing from Wikilink lookups.
+5. Luhman, version 1.2.0. I'm unsure if it's compatible with my current Zettelkasten configuration. The developer has misspelled Luhmann's surname. I have turned off this plugin.
+6. Pandoc Reference List, version 2.0.25.
+7. Strange New Worlds, version 2.1.4. Useful to find related notes. 
+8. Templater, version 2.8.0. An essential plugin for defining the Zettel template and adding annotations to Wikilinks. Beware: updating Templater erases your template key shortcuts.
+9. TikzJax, version 0.52. It seems promising, but it hasn't worked for me yet.
+
+I have modified the arguments in the Enhancing Export plugin, version 1.10.8, to refer to modified defaults files I borrowed from my former Zettlr configuration. 
 
 [export.latex.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.latex.yaml)
 
@@ -68,18 +71,10 @@ See [Your own TEXMF root directories](https://miktex.org/kb/texmf-roots#:~:text=
 
 And here's the LaTeX style file of every LaTeX color I could locate: [LatexColors.incl.sty](https://github.com/flengyel/Zettel/blob/main/LatexColors.incl.sty). This style file was borrowed from https://github.com/Inventium/latexcolor.com, which I was led to from http://latexcolor.com/. The site http://latexcolor.com lists the LaTeX color swatches in alphabetical order. 
 
-## YAML Header Snippet
+## Templater templates
 
-Zettlr can partially automate the inclusion of a YAML header in your Zettels. Add the following to 
+I now use two Templater templates, one to create a skeletal note with the requisite YAML header and markdown subsections and one to append a title to a Wikilink while preserving the line containing the Wikilink.
 
-`File -> Preferences -> Assets Manager -> Snippets`
+The New File Template is available at [NewFileTemplate.md](https://raw.githubusercontent.com/flengyel/Zettel/main/NewFileTemplate.md).
 
-```yaml
----
-title: "${1:FZID}.0.$CURRENT_YEAR_SHORT.$CURRENT_MONTH$CURRENT_DATE ${2:title}"
-reference-section-title: References
----
-# ${1:FZID}.0.$CURRENT_YEAR_SHORT.$CURRENT_MONTH$CURRENT_DATE ${2:title}
-
-$0
-```
+The Wikilink Title template is available at [WikilinkTitle.md](https://raw.githubusercontent.com/flengyel/Zettel/main/WikilinkTitle.md).
