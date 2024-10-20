@@ -1,14 +1,16 @@
-There are many ways to implement a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. As of October 13, 2024, the software components of my digital Zettelkasten are the following.
+There are many ways to implement and cultivate a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. As of October 20, 2024, the software components of my digital Zettelkasten are the following.
 
-* [Obsidian](https://obsidian.md) 1.6.7 + additional configuration; see below. 
+* [Obsidian](https://obsidian.md) 1.7.4 + additional configuration; see below. 
 * [Pandoc](https://pandoc.org/) 2.19 
 * [MiKTeX](https://miktex.org/) 22.1
-* [Zotero](https://www.zotero.org/) 6.0.36 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.240
+* [Zotero](https://www.zotero.org/) 7.0.4 with the [BetterBibTeX](https://retorque.re/zotero-better-bibtex/) add on, version 6.7.240
 * [WinEDT 11](https://winedt.com)  My favorite LaTeX editor.
 
 ## Project-related software 
+I use this software for projects based on the notes I've kept in my Zettelkasten, and for programming templates used in the Zettelkasten software. None of this is essential for most Zettelkasten users.
+
 * [SageMath](https://SageMath.org) 9.8, compiled from source + Jupyter notebooks. [[SageMath 9.6 compilation notes]]
-* [Visual Studio Code](https://code.visualstudio.com/) Indispensable for programming.
+* [Visual Studio Code](https://code.visualstudio.com/) Indispensable for programming add ons.
 * [Scrivener 3.0](https://www.literatureandlatte.com/introducing-scrivener-3-for-windows) This may fall off the list. I hardly use Scrivener.
 
 
