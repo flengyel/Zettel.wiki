@@ -11,7 +11,7 @@ reference-section-title: References
 
 My answer is that I want the ZK to support certain research projects. It should support the development of a predictive framework for answering the questions in Carl Wieman's [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082) that must be addressed for such projects to be successful.<sup>&Dagger;</sup> 
 
->We found that all the experts optimized their disciplinary knowledge for making decisions. We describe that knowledge-organization structure as a “predictive framework.” [Edited by Grammary.]
+>We found that all the experts optimized their disciplinary knowledge for making decisions. We describe that knowledge-organization structure as a “predictive framework.” [Edited by Grammarly, with apologies to the author.]
 
 I'm assuming the obvious: that research activities require decision-making and that "... knowledge-free problem-solving is a meaningless concept."<sup>&dagger;</sup> I cannot think of a better process for my purposes than that of [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082). 
 
