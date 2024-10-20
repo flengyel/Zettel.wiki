@@ -1,4 +1,4 @@
-```YAML  
+"`YAML  
 id: Why.0.23.0425
 title: Why.0.23.0425 Why create a Zettelkasten?  
 reference-section-title: References  
@@ -7,9 +7,9 @@ reference-section-title: References
 
 ## Zettelkasten and you
 
-According to S&ouml;nke Ahrens, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it. Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative. Ahrens wants to cultivate intellectuals who follow ideas wherever they may lead and claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer. By contrast, the usual methods prepare students for employment as mental technicians who must write about topics of interest to their employers. I owe the distinction between intellectuals, who follow ideas where they may lead, and mental technicians, whose attention is directed to non-epistemic ends, to Richard Hofstadter in "Anti-Intellectualism in American Life."
+According to S&ouml;nke Ahrens, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it. Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative. Ahrens wants to cultivate intellectuals who follow ideas wherever they may lead and claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer. By contrast, the usual methods prepare students for employment as mental technicians who must write about topics of interest to their employers. To Richard Hofstadter in "Anti-Intellectualism in American Life," I owe the distinction between intellectuals, who follow ideas wherever they may lead, and mental technicians, who direct their attention to external, non-epistemic ends. 
 
-I imagine Ahrens's proposal will not see widespread adoption because his emphasis on internally motivated writing conflicts with the non-epistemic, capitalistic, and political pressures affecting institutionalized education. However, my interest, and perhaps yours, is in following ideas wherever they may lead, and to that end, I find the Zettelkasten helps. (I agree with the philosopher Rachel Fraser that [there are no intellectual virtues](https://aeon.co/essays/why-intellectual-humility-isnt-always-a-virtue); the Zettelkasten cannot help with nonexistent virtues.) Marketing and its protean capacity to co-opt anything for profit tells another story. Cultivating a Zettelkasten does not make one an intellectual; thus, we see the Zettelkasten marketed as a so-called "personal knowledge management" system of use to the mental technician. 
+I imagine Ahrens's proposal will not see widespread adoption because his emphasis on internally motivated writing conflicts with the non-epistemic, capitalistic, and political pressures affecting institutionalized education. However, my interest, and perhaps yours, is in following ideas wherever they may lead, and to that end, I find the Zettelkasten helps. (I agree with the philosopher Rachel Fraser that [there are no intellectual virtues](https://aeon.co/essays/why-intellectual-humility-isnt-always-a-virtue); the Zettelkasten cannot help with nonexistent virtues.) With its protean capacity to co-opt anything for profit, marketing tells another story. Cultivating a Zettelkasten does not make one an intellectual; thus, we see the Zettelkasten marketed as a so-called "personal knowledge management" system of use to the mental technician. 
 
 ## The siren song of brain prosthetics
 
@@ -19,9 +19,9 @@ In my case, the Zettelkasten was the system of last resort to support writing an
 
 The Zettelkasten should support the development of a predictive framework for answering the questions in Carl Wieman's [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082) that must be addressed for such projects to be successful.<sup>&Dagger;</sup> 
 
->We found that all the experts optimized their disciplinary knowledge for making decisions. We describe that knowledge-organization structure as a “predictive framework.” [Edited by Grammarly, with apologies to the author.]
+>We found that all the experts optimized their disciplinary knowledge for making decisions. We describe that knowledge-organization structure as a "predictive framework." [Edited by Grammarly, with apologies to the author.]
 
-I'm assuming the obvious: that research activities require decision-making and that "... knowledge-free problem-solving is a meaningless concept."<sup>&dagger;</sup> Although I am not a physicist, I cannot think of a better process for my purposes than that of [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082). 
+I'm assuming the obvious: that research activities require decision-making and that "... knowledge-free problem-solving is a meaningless concept." <sup>&dagger;</sup> Although I am not a physicist, I cannot think of a better process for my purposes than that of [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082). 
 
 ## For writing
 
