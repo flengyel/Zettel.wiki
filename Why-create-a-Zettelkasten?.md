@@ -6,9 +6,6 @@ reference-section-title: References
 # Why create a Zettelkasten?
 
 ## Zettelkasten and you
-# Why create a Zettelkasten?
-
-## Zettelkasten and you
 
 According to S&ouml;nke Ahrens in _How to Take Smart Notes, 2nd Ed_, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it (Ahrens 2022, pp. 2-3). Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative (_ibid_., pp. 44-46). While Ahrens critiques ineffective study methods and the lack of integration between note-taking, thinking, and writing in traditional education, he wants to cultivate intellectuals who follow ideas wherever they lead. He claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer. By contrast, the usual methods prepare students for employment as mental technicians who must write about topics of interest to their employers. I owe the distinction between intellectuals, who follow ideas wherever they may lead, and mental technicians, who direct their attention to external, non-epistemic ends, to Richard Hofstadter in _Anti-Intellectualism in American Life_. This distinction, which does not appear in Ahrens, informs my interpretation of Ahrens' critique. (There is no definite boundary between intellectuals and mental technicians.)
 
