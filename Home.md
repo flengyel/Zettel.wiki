@@ -10,5 +10,3 @@ Terminological troubles beset the account of note categories in the English tran
 UPDATE: I prefer the terms [_Source Note_ and _Point Note_ of Professor Dan Allosso](https://minnstate.pressbooks.pub/write/) to the terms _Literature Note_ and _Permanent Note_ of Sönke Ahrens. 
 [Since Ahrens writes that Literature Notes are Permanent Notes, the more pedantic formulation is _Permanent non-Literature Note_.]  
 
-## [[ID regex and alphabetic index]]
-It took a while to settle on an index and ID format. 
