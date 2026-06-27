@@ -5,6 +5,10 @@ reference-section-title: References
 ```
 # Why create a Zettelkasten?
 
+## The siren song of brain prosthetics
+
+For me, the Zettelkasten is the system of last resort for writing and research. I've tried index cards, blogs, Kanban boards, journals, mind maps, structured procrastination, spaced-repetition algorithms for long-term memory, dual-N-back for short-term memory, transcranial direct-current stimulation, URL bookmarking sites, flashcards, incremental reading in SuperMemo, Scrivener, emails to myself, and wikis. Wikis were the most effective of these until they ran out of gas. Still, the siren song of brain prosthetics, ringing like the tinnitus in my ears, led me to the Zettelkasten, the only system I've tried with any staying power.
+
 ## Zettelkasten and you
 
 According to S&ouml;nke Ahrens in _How to Take Smart Notes, 2nd Ed_, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it (Ahrens 2022, pp. 2-3). Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative (_ibid_., pp. 44-46). While Ahrens critiques ineffective study methods and the lack of integration between note-taking, thinking, and writing in traditional education, he wants to cultivate intellectuals who follow ideas wherever they lead. He claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer. By contrast, the usual methods prepare students for employment as mental technicians who must write about topics of interest to their employers. I owe the distinction between intellectuals, who follow ideas wherever they may lead, and mental technicians, who direct their attention to external, non-epistemic ends, to Richard Hofstadter in _Anti-Intellectualism in American Life_. This distinction, which does not appear in Ahrens, informs my interpretation of Ahrens' critique. (There is no definite boundary between intellectuals and mental technicians.)
@@ -15,23 +19,13 @@ Even if Ahrens were more specific on implementation details and his terminology 
 
 With its protean capacity to co-opt anything for profit, the market tells another story. Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The term "personal knowledge management" is non-neutral, given its marketing toward professionals seeking to enhance productivity, efficiency, and practical outcomes. However, the [software guide](https://github.com/flengyel/Zettel/wiki/Zettelkasten-software-components) makes no distinction between intellectuals and mental technicians, which I mention to account for some of the appeal of the Zettekasten lost to marketing and for what I take to be S&ouml;nke Ahrens', Dan Allosso's, and Bob Doto's interest; Bob Doto uses his Zettelkasten to support his spiritual practice and provides illustrations in _A System for Writing_. 
 
-## The siren song of brain prosthetics
-
-In my case, the Zettelkasten was the system of last resort to support writing and research projects. I've tried index cards, blogs, Kanban boards, journals, mind maps, structured procrastination, spaced-repetition algorithms for long-term memory, dual-N-back for short-term memory, transcranial direct-current stimulation, URL bookmarking sites, flashcards, incremental reading in SuperMemo, Microsoft One Note, Scrivener, emails to myself, wikis, and straw grasping. Wikis were the most effective of these until they ran out of gas. Still, the siren song of brain prosthetics, ringing like the tinnitus in my ears, led me to the Zettelkasten, the only system I've tried with any staying power besides writing on blank sheets of paper.
-
 ## For research
 
 The Zettelkasten should support the development of a predictive framework for answering the questions in Carl Wieman's [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082) that must be addressed for such projects to be successful.<sup>&Dagger;</sup> 
 
 >We found that all the experts optimized their disciplinary knowledge for making decisions. We describe that knowledge-organization structure as a "predictive framework." [Edited by Grammarly, with apologies to the author.]
 
-I'm assuming the obvious: that research activities require decision-making and that "... knowledge-free problem-solving is a meaningless concept." <sup>&dagger;</sup> Although I am not a physicist, I cannot think of a better process for my purposes than that of [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082). 
-
-## For writing
-
-
-I have become interested in studying poetry. The ZK is one place to record what some authors term the "argument" of a poem; others call this, less descriptively, a summary.
-
+I'm assuming the obvious: that research activities require decision-making and that "... knowledge-free problem-solving is a meaningless concept."  Although I am not a physicist, I cannot think of a better process for my purposes than that of [How to become a successful physicist](https://physicstoday.scitation.org/doi/10.1063/PT.3.5082). 
 
 ## SEE ALSO
 
@@ -40,9 +34,4 @@ I have become interested in studying poetry. The ZK is one place to record what 
 
  #zettelkasten-method #keystone-zettel
 
-***
-
-<sup>&dagger;</sup><small>You don't need a Nobel Laureate to state the obvious, but it can help to have their endorsement. The process is not obvious in this case, and you need the Nobel Laureate to state it.</small>
-
-<sup>&Dagger;</sup><small>For some projects, a subset of the 29 sets of questions in Wieman will do.</small>
 
