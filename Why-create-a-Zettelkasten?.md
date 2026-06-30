@@ -1,9 +1,4 @@
-```YAML  
-id: Why.0.23.0425
-title: Why.0.23.0425 Why create a Zettelkasten?  
-reference-section-title: References  
-```
-# Why create a Zettelkasten?
+# Why create a Zettelkasten
 
 ## The siren song of brain prosthetics
 
