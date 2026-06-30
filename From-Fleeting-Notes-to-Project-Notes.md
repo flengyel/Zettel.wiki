@@ -63,7 +63,7 @@ I wish to thank @taurusnoises for professional editorial assistance and encourag
 
 ## CC BY-SA 4.0 Acknowledgment
 
-This article was cited in a series of articles on the terminology of Ahrens until the series referenced only itself.  
+This article was cited in an online series on the terminology of Ahrens until CC BY-SA was taken to mean CC NO-SA, following established Internet practice.  
 
 # References
 Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. North Charleston, SC: CreateSpace.
