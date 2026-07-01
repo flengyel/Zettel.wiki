@@ -68,7 +68,7 @@ Ahrens recommends that permanent notes be written in “your own words” (Ahren
 
 A literature note is a source reference in a reference manager, optionally with one or more attached notes.
 
-The term “literature note” derives from the note cards on which Niklas Luhmann recorded bibliographic references (Ahrens 2017, 18). Occasionally Luhmann wrote brief remarks on the reverse of these cards (Ahrens 2017, 18, 43; Schmidt 2013, 170). Despite the terminology, a literature note is a reference in a reference manager like Zotero, optionally with attached notes. In Ahrens, the reference manager is where literature notes go (Ahrens 2017, 43).
+The term “literature note” derives from the note cards on which Niklas Luhmann recorded bibliographic references (Ahrens 2017, 18). Occasionally Luhmann wrote brief remarks on the reverse of these cards (Ahrens 2017, 18, 43; Schmidt 2013, 170). Despite the terminology, I treat a literature note in Ahrens as a reference-manager entry, optionally with attached notes. In Ahrens, the reference manager is where literature notes go (Ahrens 2017, 43).
 
 ### Main notes: a subcategory of permanent notes
 
