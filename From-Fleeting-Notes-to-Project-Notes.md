@@ -20,7 +20,7 @@ Literature notes and main notes are permanent notes. Literature notes are stored
 
 For purposes of this review, the Zettelkasten proper consists of a reference manager and a slip-box. In a digital implementation, the slip-box is editing and note-linking software such as [The Archive](https://zettelkasten.de/the-archive/), [Logseq](https://logseq.com/), [Obsidian](https://obsidian.md), [Roam Research](https://roamresearch.com/), [Zettel Notes](https://znotes.thedoc.eu.org/), or [Zettlr](https://zettlr.com).
 
-Ahrens also lists something to write with, something to write on, and an editor (Ahrens 2017, 29–31). In software, the editor is usually combined with the slip-box. A pen and notebook, paper, or other temporary capture medium belongs to the workflow.
+Ahrens also lists something to write with, something to write on, and an editor (Ahrens 2017, 29–31). In software, the editor is usually combined with the slip-box. Temporary capture media belong to the workflow.
 
 Fleeting notes are disposable inputs to the Zettelkasten workflow. 
 
