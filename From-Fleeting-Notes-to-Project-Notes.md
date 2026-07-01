@@ -48,7 +48,7 @@ Ahrens advises reading with paper and pen in hand and advises against highlighti
 
 Ahrens refers to the “fleeting literature note” as the handwritten precursor to the literature note (Ahrens 2017, 44). There is no name in Ahrens for the fleeting note that is rewritten as a main note.
 
-Fleeting notes play a normative role in Ahrens’s account of the Zettelkasten Method. For Ahrens, the Zettelkasten Method is a systematic approach to academic research and nonfiction writing. The first step in the method is to jot down fleeting notes while reading, attending lectures and seminars, or doing something else (Ahrens 2017, 23, 41, 43).
+Fleeting notes play a normative role in Ahrens’s account of the Zettelkasten Method. For Ahrens, the Zettelkasten Method is a systematic approach to academic research and nonfiction writing. Fleeting notes are prescribed for quick capture while reading, attending lectures and seminars, or doing something else; when the thought is already fully formed, the preliminary steps may be skipped (Ahrens 2017, 23, 41, 43).
 
 #### Aside: instrumentalism
 
