@@ -18,9 +18,11 @@ Literature notes and main notes are permanent notes. Literature notes are stored
 
 ### Zettelkasten components
 
-A Zettelkasten consists of three components: a slip-box, which may be implemented in editing and note-linking software such as [The Archive](https://zettelkasten.de/the-archive/), [Logseq](https://logseq.com/), [Obsidian](https://obsidian.md), [Roam Research](https://roamresearch.com/), [Zettel Notes](https://znotes.thedoc.eu.org/), or [Zettlr](https://zettlr.com); a reference manager, such as Zotero or Mendeley; and a pen and notebook or paper for fleeting notes (Ahrens 2017, 29–31).
+For purposes of this review, the Zettelkasten proper consists of a reference manager and a slip-box. In a digital implementation, the slip-box is editing and note-linking software such as [The Archive](https://zettelkasten.de/the-archive/), [Logseq](https://logseq.com/), [Obsidian](https://obsidian.md), [Roam Research](https://roamresearch.com/), [Zettel Notes](https://znotes.thedoc.eu.org/), or [Zettlr](https://zettlr.com).
 
-Ahrens includes a fourth component, an editor (Ahrens 2017, 31). In software, the editor is usually combined with the slip-box function; I count three components. Here “slip-box” means the corresponding software component.
+Ahrens also lists something to write with, something to write on, and an editor (Ahrens 2017, 29–31). In software, the editor is usually combined with the slip-box. A pen and notebook, paper, or other temporary capture medium belongs to the workflow.
+
+Fleeting notes are disposable inputs to the Zettelkasten workflow. 
 
 ### Workflow
 
