@@ -42,7 +42,7 @@ Ahrens misses an opportunity to revisit Luhmann’s workflow in terms of the des
 
 ### Fleeting notes
 
-Fleeting notes are temporary notes to be discarded after one or two days, once recast for inclusion in the Zettelkasten as permanent notes. Ahrens assigns the fleeting note to its own category to emphasize its function and the habits he wants users of the Zettelkasten Method to adopt. “Fleeting notes are there for capturing ideas quickly while you are busy doing something else” (Ahrens 2017, 43).
+Fleeting notes are temporary notes to be used within a day or two. Useful ones may be recast as literature notes or main notes; the rest are discarded. Ahrens assigns the fleeting note to its own category to emphasize its function and the habits he wants users of the Zettelkasten Method to adopt. “Fleeting notes are there for capturing ideas quickly while you are busy doing something else” (Ahrens 2017, 43).
 
 Ahrens advises reading with paper and pen in hand and advises against highlighting, marking up books, and leaving slips of paper around (Ahrens 2017, 29, 85, 87). Ahrens also expects fleeting notes to be written judiciously on the spot, rewritten as main notes or literature notes, and discarded within a day or two (Ahrens 2017, 43). This is crucial: for Ahrens, failure to cultivate the habit of reading with pen and paper in hand is failure to follow the Zettelkasten Method (Ahrens 2017, 146).
 
