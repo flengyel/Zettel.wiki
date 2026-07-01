@@ -26,8 +26,7 @@ Fleeting notes are disposable inputs to the Zettelkasten workflow.
 
 ### Workflow
 
-The Zettelkasten Method describes the standardized note format used and the workflow of notes and source references among the tools in the Zettelkasten workflow (Ahrens 2017, 23–24, 41, 45). The workflow starts with handwritten notes and ends with permanent notes in the slip-box or reference manager, or with project notes for writing projects based on the contents of the Zettelkasten (Ahrens 2017, 23, 41–45).
-
+The Zettelkasten Method describes the standardized note format used and the workflow of notes and source references among the tools in the Zettelkasten workflow (Ahrens 2017, 23–24, 41, 45). In Ahrens’s schematic workflow, handwritten fleeting notes are temporary inputs; the workflow ends with permanent notes in the slip-box or reference manager, or with project notes for writing projects based on the contents of the Zettelkasten (Ahrens 2017, 23, 41–45).
 
 #### Niklas Luhmann’s workflow
 
