@@ -6,9 +6,9 @@ Last checked: 2026-07-02
 
 | Component | Role | Version/status |
 |---|---|---|
-| Obsidian | note editor and slip-box interface | installed; version unavailable |
+| Obsidian | note editor and slip-box interface | 1.12.7 |
 | Zotero | reference manager | 9.0.5 |
-| Visual Studio Code | editing repository scripts, templates, and Markdown files | installed; version unavailable |
+| Visual Studio Code | editing repository scripts, templates, and Markdown files | 1.126 |
 | Pandoc | Markdown export and citation processing | pandoc 3.9.0.2 |
 | MiKTeX | LaTeX distribution for PDF export | One MiKTeX Utility 1.12 (MiKTeX 26.5) |
 | Python | repository tooling | Python 3.14.4 |
