@@ -1,7 +1,7 @@
 # UNDER CONSTRUCTION 
 
-## [[Zettelkasten software components]] 
-There are many ways to implement a digital Zettelkasten. An inventory of my software components and configuration files is available at [[Zettelkasten software components]].
+## [[Zettelkasten software environment]] 
+There are many ways to implement a digital Zettelkasten. An inventory of my software components [[Zettelkasten environment]].
 
 ## [[From Fleeting Notes to Project Notes]] 
 
