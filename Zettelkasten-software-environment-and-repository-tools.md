@@ -4,7 +4,7 @@ Last checked: 2026-07-02
 
 ## Zettelkasten software
 
-Software used directly to write, search, cite, and maintain notes.
+Software used directly with the Zettelkasten.
 
 | Component | Role | Version/status |
 |---|---|---|
@@ -12,17 +12,17 @@ Software used directly to write, search, cite, and maintain notes.
 | Zotero | reference manager | 9.0.5 |
 | Better BibTeX | Zotero add-on for stable citation keys and bibliography export | manual |
 
-## Export and typesetting toolchain
+## Export software
 
-Software used to export Markdown notes and work with LaTeX or PDF output.
+Software used to export notes and work with LaTeX or PDF output.
 
 | Component | Role | Version/status |
 |---|---|---|
 | Pandoc | Markdown export and citation processing | pandoc 3.9.0.2 |
 | MiKTeX | LaTeX distribution for PDF export | One MiKTeX Utility 1.12 (MiKTeX 26.5) |
-| WinEdt | LaTeX editor used with exported LaTeX or PDF output | manual |
+| WinEdt 11 | LaTeX editor used with exported LaTeX or PDF output | 11.2 |
 
-## Repository maintenance tools
+## Repository tools
 
 Software used to maintain this repository and generated Wiki documentation. These tools are not required merely to use the Zettelkasten.
 
