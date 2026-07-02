@@ -1,4 +1,4 @@
-# Zettelkasten software environment and repository tools
+
 
 This page records the software environment and repository tools used with my digital Zettelkasten.
 
