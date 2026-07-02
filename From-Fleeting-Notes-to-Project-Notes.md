@@ -8,7 +8,7 @@ Ahrens discusses five categories of notes. There are three main descriptive cate
 
 | Term | Taxonomic role | Location | Function | Fate |
 |---|---|---|---|---|
-| Fleeting note | Main descriptive category | Paper, notebook, or other temporary medium | Captures ideas quickly | Discarded after one or two days |
+| Fleeting note | Main descriptive category | Paper, notebook, or other temporary medium | Captures ideas quickly | Used within one or two days, then discarded |
 | Permanent note | Main descriptive category | Reference manager or slip-box | Preserves information in a permanently understandable form | Kept |
 | Literature note | Subcategory of permanent note | Reference manager | Records a bibliographic reference, optionally with attached notes | Kept in the reference manager |
 | Main note | Subcategory of permanent note | Slip-box | Records a self-contained thought, written as if for print | Kept in the slip-box |
