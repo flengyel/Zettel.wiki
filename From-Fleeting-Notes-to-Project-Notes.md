@@ -56,7 +56,7 @@ Ahrens advises writers to act “as if nothing counts other than writing” (Ahr
 
 ### Permanent notes
 
-Permanent notes are self-contained notes that end up in the slip-box or in a reference manager. Ahrens defines permanent notes as follows:
+Permanent notes are self-contained notes stored in the slip-box or in a reference manager. Ahrens defines permanent notes as follows:
 
 > Permanent notes, which will never be thrown away and contain the necessary information in themselves in a permanently understandable way. They are always stored in the same way in the same place, either in the reference system or, written as if for print, in the slip-box.
 
