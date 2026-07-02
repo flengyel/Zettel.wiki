@@ -4,11 +4,11 @@ Last checked: 2026-07-02
 
 ## Zettelkasten software environment
 
-| Component | Role | Version probe |
+| Component | Role | Version/status |
 |---|---|---|
-| Obsidian | note editor and slip-box interface | C:\Users\fleng\AppData\Local\Programs\Obsidian\Obsidian.exe |
-| Zotero | reference manager | C:\Program Files\Zotero\zotero.exe |
-| Visual Studio Code | editing repository scripts, templates, and Markdown files | C:\Users\fleng\AppData\Local\Programs\Microsoft VS Code\Code.exe |
+| Obsidian | note editor and slip-box interface | installed; version unavailable |
+| Zotero | reference manager | 9.0.5 |
+| Visual Studio Code | editing repository scripts, templates, and Markdown files | installed; version unavailable |
 | Pandoc | Markdown export and citation processing | pandoc 3.9.0.2 |
 | MiKTeX | LaTeX distribution for PDF export | One MiKTeX Utility 1.12 (MiKTeX 26.5) |
 | Python | repository tooling | Python 3.14.4 |
@@ -18,6 +18,9 @@ Last checked: 2026-07-02
 
 | Plugin | Role | Version |
 |---|---|---|
+| Templater | note creation and WikiLink-title insertion | 2.20.5 |
+| Front Matter Title | display YAML title values in Obsidian views | 3.13.1 |
+| Pandoc Reference List | display Pandoc-style citations from bibliography data | 2.0.25 |
 
 ## Sync and replication
 
@@ -27,9 +30,6 @@ These components replicate the Zettelkasten vault. They are operational infrastr
 |---|---|---|---|
 | Syncthing | Raspberry Pi | always-on replication endpoint for the Zettelkasten vault; functions like a NAS | manual |
 | SyncTrayzor | Windows workstation | Windows tray interface used to monitor or manage synchronization | manual |
-| Templater | note creation and WikiLink-title insertion | 2.20.5 |
-| Front Matter Title | display YAML title values in Obsidian views | 3.13.1 |
-| Pandoc Reference List | display Pandoc-style citations from bibliography data | 2.0.25 |
 
 ## Repository support tools
 
