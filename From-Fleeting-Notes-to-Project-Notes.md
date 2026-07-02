@@ -50,10 +50,6 @@ Ahrens refers to the “fleeting literature note” as the handwritten precursor
 
 Fleeting notes play a normative role in Ahrens’s account of the Zettelkasten Method. For Ahrens, the Zettelkasten Method is a systematic approach to academic research and nonfiction writing. Fleeting notes are prescribed for quick capture while reading, attending lectures and seminars, or doing something else; when the thought is already fully formed, the preliminary steps may be skipped (Ahrens 2017, 23, 41, 43).
 
-#### Aside: instrumentalism
-
-Ahrens advises writers to act “as if nothing counts other than writing” (Ahrens 2017, 38). Taken literally, this maxim commits the writer to an instrumental approach to life: experience becomes material for a workflow that begins with the fleeting note.
-
 ### Permanent notes
 
 Permanent notes are self-contained notes stored in the slip-box or in a reference manager. Ahrens defines permanent notes as follows:
