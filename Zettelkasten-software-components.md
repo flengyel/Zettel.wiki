@@ -1,6 +1,6 @@
 There are many ways to implement a digital Zettelkasten. I use a Windows 11 system, which has constrained my software choices. 
 
-The software inventory 
+The software inventory is available at [Zettelkasten software inventory]().
 
 ### Obsidian Templater templates
 
