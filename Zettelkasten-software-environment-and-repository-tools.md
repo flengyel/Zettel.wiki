@@ -39,7 +39,7 @@ Plugins used inside the Obsidian vault.
 | Plugin | Role | Version |
 |---|---|---|
 | Advanced Tables | improved table navigation, formatting, and editing | not detected |
-| Argument Map with ArguDown | create argument maps from notes using ArguDown syntax | not detected |
+| Argument Map with Argdown | create argument maps from notes using argdown syntax | not detected |
 | Better Word Count | display word counts of selected text | not detected |
 | Book Search | search for books in Google Books, Open Library, etc | not detected |
 | Calendar | calendar view for daily notes | not detected |
