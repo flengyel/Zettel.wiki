@@ -1,24 +1,33 @@
-This page documents manually maintained software configuration used with the [[Zettelkasten software inventory]]. The inventory page reports what is installed; this page records how local templates, export settings, and LaTeX support files fit together.
+This page documents the manually maintained Obsidian, Pandoc, and MiKTeX configuration used with the [[Zettelkasten software inventory]]. The inventory page records installed software and repository files; this page records the working configuration used to create notes and export them to LaTeX or PDF.
 
-## Repository locations
+## Configuration paths
 
-The main repository contains the source files used by the configuration described here.
+| Item | Location |
+|---|---|
+| Zettelkasten vault | `C:\Users\fleng\Zettelkasten` |
+| Enhancing Export settings | `C:\Users\fleng\Zettelkasten\.obsidian\plugins\obsidian-enhancing-export\data.json` |
+| Export output directory | `C:\Users\fleng\Zettelkasten\LaTeX` |
+| Bibliography JSON | `C:\Users\fleng\Zettelkasten\media\My Library.json` |
+| Pandoc executable | `pandoc` |
+| Pandoc LaTeX template | `C:\Users\fleng\mytexmf\tex\latex\templates\template.tex` |
+| Local LaTeX color package | `C:\Users\fleng\mytexmf\tex\latex\mystylefiles\LatexColors.incl.sty` |
+| Local TEXMF root | `C:\Users\fleng\mytexmf` |
 
-| Path | Purpose |
+The repository source files for this configuration are:
+
+| Repository path | Purpose |
 |---|---|
 | [`templates/NewFileTemplate.md`](https://github.com/flengyel/Zettel/blob/main/templates/NewFileTemplate.md) | Obsidian Templater template for creating a new Zettel. |
 | [`templates/Timestamp.md`](https://github.com/flengyel/Zettel/blob/main/templates/Timestamp.md) | Obsidian Templater template for inserting a bracketed timestamp. |
 | [`templates/WikilinkTitle.md`](https://github.com/flengyel/Zettel/blob/main/templates/WikilinkTitle.md) | Obsidian Templater template for appending a linked note title after an ID-only WikiLink. |
 | [`pandoc/template.tex`](https://github.com/flengyel/Zettel/blob/main/pandoc/template.tex) | Modified Pandoc LaTeX template used by LaTeX and PDF export. |
-| [`LaTeX/LatexColors.incl.sty`](https://github.com/flengyel/Zettel/blob/main/LaTeX/LatexColors.incl.sty) | LaTeX color style file, intended for installation in a local TEXMF tree when used by exported documents. |
-
-The Enhancing Export plugin settings file, `data.json`, is vault-local configuration rather than a repository source file. It contains absolute paths and should be treated as local state unless a scrubbed example is deliberately added to the repository.
+| [`LaTeX/LatexColors.incl.sty`](https://github.com/flengyel/Zettel/blob/main/LaTeX/LatexColors.incl.sty) | LaTeX color style file installed in the local TEXMF tree. |
 
 ## Obsidian Templater templates
 
 ### New file template
 
-`templates/NewFileTemplate.md` is used to create a new Zettel. It prompts for an alpha keyword and a title, builds the note ID from the alpha keyword plus the current timestamp, renames the file to that ID, and writes the standard front matter and section skeleton:
+`templates/NewFileTemplate.md` creates a new Zettel. It prompts for an alpha keyword and a title, builds the note ID from the alpha keyword plus the current timestamp, renames the file to that ID, and writes the standard front matter and section skeleton:
 
 ```markdown
 ---
@@ -33,7 +42,7 @@ reference-section-title: References
 ## References
 ```
 
-This template implements the note-format relation described in the README: the filename is the immutable ID, the `id:` field is the same ID, the `title:` field begins with the ID followed by the note title, and the H1 contains only the note title.
+This template implements the note-format relation used throughout the Zettelkasten: the filename is the immutable ID, the `id:` field is the same ID, the `title:` field begins with the ID followed by the title, and the H1 contains only the title.
 
 ### Timestamp template
 
@@ -43,7 +52,7 @@ This template implements the note-format relation described in the README: the f
 [YYYY-MM-DD HH:mm:ss]
 ```
 
-This is useful in periodic notes and other working notes where a dated log entry is needed.
+The timestamp template is mainly useful in periodic notes and working-log notes.
 
 ### WikiLink title template
 
@@ -53,19 +62,19 @@ This is useful in periodic notes and other working notes where a dated log entry
 [[CATS.1.0.24.0416]]
 ```
 
-then opens the linked note, reads its `title:` field, strips the leading ID if it matches the WikiLink target, and inserts the remaining title as plain text immediately after the WikiLink:
+then opens the linked note, reads its `title:` field, strips the leading ID when it matches the WikiLink target, and inserts the remaining title as plain text after the WikiLink:
 
 ```markdown
 [[CATS.1.0.24.0416]] Loose ends and co-loose coends
 ```
 
-For `SEE ALSO` lines, the preferred portable form is still:
+For `SEE ALSO` lines, use the portable index-link form:
 
 ```markdown
 [[<ID>]]  <TITLE>  
 ```
 
-That keeps the WikiLink target ID-only, keeps the title outside the WikiLink, inserts two spaces after the closing `]]`, and ends the line with two spaces when a hard Markdown line break is desired in previewers.
+The WikiLink target remains ID-only, the title remains plain text outside the WikiLink, two spaces follow the closing `]]`, and two trailing spaces request a Markdown hard line break in previewers that implement that rule.
 
 ## Export path
 
@@ -75,70 +84,62 @@ The export path is:
 Obsidian note -> Enhancing Export plugin -> Pandoc -> MiKTeX / pdflatex -> PDF or LaTeX output
 ```
 
-The note supplies Markdown, Pandoc citations, image links, raw LaTeX or TikZ code blocks, and optional YAML metadata. Enhancing Export supplies the Pandoc command-line arguments. Pandoc reads the Markdown and any defaults files, then either writes LaTeX or invokes a LaTeX engine to produce PDF.
+The note supplies Markdown, Pandoc citations, image links, raw LaTeX or TikZ code blocks, and optional YAML metadata. Enhancing Export supplies the Pandoc command-line arguments. Pandoc reads the Markdown, applies the selected template and citation processing, and either writes LaTeX or invokes a LaTeX engine to produce PDF.
 
 ## Enhancing Export configuration
 
-The attached Enhancing Export `data.json` is not currently aligned with the Zettelkasten vault path. It contains hard-coded `P:/` paths in the PDF and LaTeX export entries, for example:
-
-```json
-"--defaults=\"P:/Templates/defaults/export.latex.yaml\"  --bibliography \"P:/media/My Library.json\""
-```
-
-and:
-
-```json
-"--resource-path=\"P:/LaTeX:${currentDir}:${attachmentFolderPath}\""
-```
-
-It also sets the plugin environment and export directories to `P:\`:
-
-```json
-"currentDir": "P:\\",
-"PDRIVE": "P:\\"
-```
-
-Those paths should be replaced before relying on PDF or LaTeX export from the current vault. Prefer plugin variables such as `${currentDir}`, `${attachmentFolderPath}`, and `${outputDir}` over hard-coded vault roots. On Windows, Pandoc resource-path components should be separated by semicolons, not by colons. A safer pattern for Windows export is therefore:
-
-```text
---resource-path="${currentDir}/LaTeX;${currentDir};${attachmentFolderPath}"
-```
-
-A corrected LaTeX or PDF export entry should also point to the actual defaults file and bibliography file used by the current vault. If the defaults and bibliography files live inside the vault, use paths based on `${currentDir}`. If they live outside the vault, document the absolute paths deliberately.
-
-The attached file also has:
+Enhancing Export invokes Pandoc through the `PDF` and `Latex` export items. The Pandoc executable is configured as:
 
 ```json
 "pandocPath": {
-  "win32": "C:\\Users\\fleng\\AppData\\Local\\Pandoc\\pandoc.exe"
+  "win32": "pandoc"
 }
 ```
 
-Verify this path from PowerShell before treating it as current:
+This uses the Pandoc executable available on the Windows `PATH`. Verify from PowerShell with:
 
 ```powershell
-where pandoc
 pandoc --version
+(Get-Command pandoc).Source
+where.exe pandoc
 ```
 
-If the first command reports a different executable, update the Enhancing Export `pandocPath.win32` setting or configure the plugin to use Pandoc from `PATH`, if that works reliably.
+The configured export directory is:
 
-## Pandoc defaults files
-
-The previous version of this page linked to `export.latex.yaml` and `export.pdf.yaml` at the main repository root. Those are not current repository locations. In the attached Enhancing Export settings, the defaults file is referenced as:
-
-```text
-P:/Templates/defaults/export.latex.yaml
+```json
+"customDefaultExportDirectory": {
+  "win32": "C:\\Users\\fleng\\Zettelkasten\\LaTeX"
+}
 ```
 
-Treat the Pandoc defaults files as vault-local or machine-local until they are deliberately added to the repository. If they are added, a reasonable repository location is:
+### PDF export item
 
-```text
-pandoc/defaults/export.latex.yaml
-pandoc/defaults/export.pdf.yaml
+The `PDF` item uses Pandoc's PDF writer and `pdflatex`:
+
+```json
+{
+  "name": "PDF",
+  "arguments": "-f ${fromFormat} --resource-path=\"${vaultDir}/LaTeX;${vaultDir};${currentDir};${attachmentFolderPath}\" -s -o \"${outputPath}\" -t pdf",
+  "customArguments": "--pdf-engine=pdflatex --template=\"C:/Users/fleng/mytexmf/tex/latex/templates/template.tex\" --citeproc --bibliography=\"${vaultDir}/media/My Library.json\"",
+  "openExportedFileLocation": true,
+  "openExportedFile": true,
+  "runCommand": false
+}
 ```
 
-Pandoc defaults files are YAML or JSON bundles of Pandoc command-line options. They are the right place for stable export options such as reader extensions, citeproc settings, bibliography defaults, template paths, and LaTeX engine settings.
+### LaTeX export item
+
+The `Latex` item writes a `.tex` file:
+
+```json
+{
+  "name": "Latex",
+  "arguments": "-f ${fromFormat} --resource-path=\"${vaultDir}/LaTeX;${vaultDir};${currentDir};${attachmentFolderPath}\" --extract-media=\"${outputDir}\" -s -o \"${outputPath}\" -t latex",
+  "customArguments": "--template=\"C:/Users/fleng/mytexmf/tex/latex/templates/template.tex\" --citeproc --bibliography=\"${vaultDir}/media/My Library.json\""
+}
+```
+
+The Windows `--resource-path` value uses semicolons between path entries. The vault root is referenced through `${vaultDir}`. The current note directory remains in the resource path through `${currentDir}` so that note-local image references still resolve.
 
 ## Pandoc LaTeX template
 
@@ -148,9 +149,23 @@ The repository template is:
 pandoc/template.tex
 ```
 
-It is based on Pandoc's default LaTeX template and contains local modifications used by Obsidian export.
+The installed template used by Enhancing Export is:
 
-First, it adds support for an extra metadata variable in the document class option list:
+```text
+C:\Users\fleng\mytexmf\tex\latex\templates\template.tex
+```
+
+Install the repository copy to the configured Pandoc template path with:
+
+```powershell
+Copy-Item `
+  C:\Users\fleng\vscode\Zettel\pandoc\template.tex `
+  C:\Users\fleng\mytexmf\tex\latex\templates\template.tex
+```
+
+The template is based on Pandoc's default LaTeX template and contains local modifications used by mathematical notes exported from Obsidian.
+
+First, it adds support for an extra metadata variable in the document-class option list:
 
 ```tex
 $if(documentclass-format-options)$
@@ -160,7 +175,7 @@ $if(documentclass-format-options)$
 $endif$
 ```
 
-Second, it loads LaTeX packages used by exported mathematical notes:
+Second, it loads packages used by exported mathematical notes:
 
 ```tex
 \usepackage{tabularray}
@@ -178,61 +193,79 @@ $if(more-header-includes)$
 $endif$
 ```
 
-This allows a note to keep extra LaTeX setup in its YAML front matter without modifying the shared template for every individual case.
+This allows individual notes to add extra LaTeX setup in their YAML front matter without changing the shared template.
 
-Pandoc template lookup is Pandoc configuration, not MiKTeX configuration. Registering a directory as a MiKTeX TEXMF root makes TeX files visible to MiKTeX, but it does not by itself tell Pandoc where to find a Pandoc template. The defaults file or plugin command line should point explicitly to the repository template or to an installed copy of the template.
+## MiKTeX and the local TEXMF tree
+
+MiKTeX uses the local TEXMF root:
+
+```text
+C:\Users\fleng\mytexmf
+```
+
+The MiKTeX Console Settings page registers that directory as a user TEXMF root:
+
+![MiKTeX TEXMF root directories](images/MYTEXMFdirectories.JPG)
+
+The color package is installed at:
+
+```text
+C:\Users\fleng\mytexmf\tex\latex\mystylefiles\LatexColors.incl.sty
+```
+
+The repository source is:
+
+```text
+LaTeX/LatexColors.incl.sty
+```
+
+Install the repository copy to the local TEXMF tree with:
+
+```powershell
+Copy-Item `
+  C:\Users\fleng\vscode\Zettel\LaTeX\LatexColors.incl.sty `
+  C:\Users\fleng\mytexmf\tex\latex\mystylefiles\LatexColors.incl.sty
+```
+
+After adding or replacing files in the local TEXMF tree, refresh the MiKTeX file-name database from MiKTeX Console or run:
+
+```powershell
+initexmf --update-fndb
+```
+
+The package is used in LaTeX documents as:
+
+```tex
+\usepackage{LatexColors.incl}
+```
+
+The Pandoc template is referenced by an explicit `--template` path in the Enhancing Export configuration. The LaTeX color package is found by MiKTeX through the registered local TEXMF root.
 
 ## Example notes that use the LaTeX export path
 
-The note `LaTeX.2e.0.22.0407.md` demonstrates a case where a custom macro definition is placed in `more-header-includes`. The note documents the reason for disabling Pandoc's `latex_macros` extension for that use case: the macro definition should reach LaTeX as raw LaTeX rather than being expanded by Pandoc before export.
+`LaTeX.2e.0.22.0407.md` demonstrates a `more-header-includes` entry containing raw LaTeX macro material. That note uses the modified template so the extra header material reaches LaTeX during export.
 
-The note `CATS202407091350.md` demonstrates a category-theory note with:
+`CATS202407091350.md` demonstrates a category-theory note with:
 
 ```yaml
 more-header-includes:
   - \usepackage{quiver}
 ```
 
-and TikZ code blocks containing `tikzcd` diagrams. This is the sort of note for which the modified template, LaTeX package availability, and Pandoc resource paths matter.
+and TikZ/TikZ-CD diagram content. This is the kind of note for which the Pandoc template, LaTeX package installation, bibliography path, and resource path all matter.
 
-## MiKTeX and the local TEXMF tree
+## Verification commands
 
-MiKTeX must know where to find local LaTeX support files that are not installed as MiKTeX packages. On this system the local TEXMF root is:
+```powershell
+pandoc --version
+(Get-Command pandoc).Source
+where.exe pandoc
 
-```text
-C:\Users\fleng\mytexmf
+Test-Path "C:\Users\fleng\Zettelkasten\media\My Library.json"
+Test-Path "C:\Users\fleng\Zettelkasten\LaTeX"
+Test-Path "C:\Users\fleng\mytexmf\tex\latex\templates\template.tex"
+Test-Path "C:\Users\fleng\mytexmf\tex\latex\mystylefiles\LatexColors.incl.sty"
+
+kpsewhich LatexColors.incl.sty
+initexmf --update-fndb
 ```
-
-The MiKTeX Console Settings page registers this directory as a user TEXMF root:
-
-![MiKTeX TEXMF root directories](images/MYTEXMFdirectories.JPG)
-
-For LaTeX style files, use a TDS-style location under the local TEXMF root, for example:
-
-```text
-C:\Users\fleng\mytexmf\tex\latex\local\LatexColors.incl.sty
-```
-
-The repository copy of `LaTeX/LatexColors.incl.sty` is source control. MiKTeX will use an installed copy from the TEXMF tree, or another location made visible through TeX's search path.
-
-A Pandoc template can be stored near the TEXMF tree for bookkeeping, but it is not a LaTeX package. If the template is kept at a path such as:
-
-```text
-C:\Users\fleng\mytexmf\tex\latex\templates\template.tex
-```
-
-then the Pandoc defaults file should refer to that file explicitly. Otherwise keep the template in the repository and refer to the repository path from the defaults file.
-
-## Configuration audit items
-
-The following items need periodic checking after moving the vault, reinstalling Pandoc, or changing LaTeX support files.
-
-| Item | Check |
-|---|---|
-| Enhancing Export vault paths | Remove stale `P:/` paths unless the vault is deliberately mounted as `P:`. |
-| Enhancing Export resource paths | Use semicolon-separated paths on Windows. |
-| Enhancing Export Pandoc executable | Compare `pandocPath.win32` with `where pandoc`. |
-| Pandoc defaults files | Decide whether defaults files are vault-local, machine-local, or repository-controlled. |
-| Pandoc template | Ensure the defaults file or export command points to the actual `template.tex`. |
-| MiKTeX TEXMF root | Ensure local `.sty` files are installed under the registered TEXMF root and that MiKTeX's file-name database has been refreshed when needed. |
-| Wiki screenshot | Keep documentation screenshots with the Wiki page, not in the `LaTeX/` source directory. |
