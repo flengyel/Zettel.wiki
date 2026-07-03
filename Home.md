@@ -1,5 +1,5 @@
-## [[Zettelkasten software environment and repository tools]] 
-There are many ways to implement a digital Zettelkasten. An inventory of my software components is available at [[Zettelkasten software environment and repository tools]].
+## [[Zettelkasten software inventory]] 
+There are many ways to implement a digital Zettelkasten. An inventory of my software components is available at [[Zettelkasten software inventory]].
 
 ## [[From Fleeting Notes to Project Notes]] 
 
