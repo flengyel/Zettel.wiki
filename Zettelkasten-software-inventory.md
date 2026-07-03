@@ -1,6 +1,6 @@
 This page records the software inventory, synchronization components, repository tools, and support files used with my digital Zettelkasten.
 
-Last checked: 2026-07-02T23:32:34-04:00
+Last checked: 2026-07-03T10:49:28-04:00
 
 ## Zettelkasten software
 
@@ -93,6 +93,9 @@ Files that support note creation, validation, export, repository documentation, 
 | `scripts/create-index-notes.bat` | creates missing reserved alphanumeric index notes for a new Zettelkasten | present |
 | `scripts/publish-software-inventory.ps1` | PowerShell automation for generating, copying, committing, and pushing the generated software inventory Wiki page | present |
 | `scripts/publish-software-inventory.cmd` | Windows command wrapper for the generated software inventory publishing script | present |
+| `doc/create-index-notes.bat.md` | documentation for scripts/create-index-notes.bat | present |
+| `doc/publish-software-inventory.ps1.md` | documentation for scripts/publish-software-inventory.ps1 | present |
+| `doc/publish-software-inventory.cmd.md` | documentation for scripts/publish-software-inventory.cmd | present |
 
 ## Local diagnostics
 
