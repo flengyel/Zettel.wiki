@@ -12,7 +12,7 @@ With its protean capacity to co-opt anything for profit, the market tells anothe
 
 ## More on the Zettelkasten Method
 
-Dan Allosso helpfully refers to Point Notes and Source Notes in [How to Make Notes and Write](https://docdrop.org/download_annotation_doc/How-to-Make-Notes-and-Write---Allosso-Dan-jzdq8.pdf)
+Dan Allosso discusses the Zettelkasten method in [How to Make Notes and Write](https://docdrop.org/download_annotation_doc/How-to-Make-Notes-and-Write---Allosso-Dan-jzdq8.pdf)
 
 Bob Doto uses his Zettelkasten to support his spiritual practice and provides illustrations in _A System for Writing_. 
 
