@@ -1,6 +1,6 @@
 This page records the software environment, synchronization components, and repository tools used with my digital Zettelkasten.
 
-Last checked: 2026-07-02
+Last checked: 2026-07-02T22:42:00-04:00
 
 ## Zettelkasten software
 
@@ -86,6 +86,9 @@ Files that support note creation, validation, export, or repository documentatio
 | `python/README-validator.md` | validator usage notes | present |
 | `python/test_zettel_validate.py` | validator unit tests | present |
 | `python/gen_software_components.py` | generates the software environment Wiki page from MANIFEST.software.yaml | present |
+| `Makefile` | optional GNU Make automation for generating and publishing the software environment Wiki page | present |
+| `scripts/publish-software-environment.ps1` | PowerShell automation for generating, copying, committing, and pushing the generated software environment Wiki page | present |
+| `scripts/publish-software-environment.cmd` | Windows command wrapper for the software environment Wiki publishing script | present |
 | `pandoc/template.tex` | modified Pandoc LaTeX template | present |
 | `LaTeX/LatexColors.incl.sty` | LaTeX color style file | present |
 | `scripts/create-index-notes.bat` | creates missing reserved alphanumeric index notes for a new Zettelkasten | present |
