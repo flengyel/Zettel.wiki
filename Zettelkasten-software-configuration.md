@@ -22,11 +22,8 @@ The Wikilink Title template is available at [WikilinkTitle.md](https://github.co
 
 I have modified the arguments in the Enhancing Export plugin, version 1.10.8, to refer to modified defaults files I borrowed from my former Zettlr configuration. 
 
-[export.latex.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.latex.yaml)
 
-[export.pdf.yaml](https://raw.githubusercontent.com/flengyel/Zettel/main/export.pdf.yaml)
-
-These modifications required a few changes to the Pandoc template.tex file. Here's mine: [template.tex](https://raw.githubusercontent.com/flengyel/Zettel/main/template.tex). This template was adapted from https://github.com/jgm/pandoc/blob/master/data/templates/default.latex. There are two modifications.
+These modifications required a few changes to the Pandoc template.tex file. Here's mine: [template.tex](https://raw.githubusercontent.com/flengyel/Zettel/main/LaTeX/template.tex). This template was adapted from https://github.com/jgm/pandoc/blob/master/data/templates/default.latex. There are two modifications.
 
 1. The first modification occurs immediately after the following two lines.
 
