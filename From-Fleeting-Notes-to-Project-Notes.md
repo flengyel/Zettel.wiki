@@ -34,9 +34,7 @@ In Ahrens’s account of Niklas Luhmann’s Zettelkasten workflow, Luhmann first
 
 #### Ahrens’s workflow
 
-For Ahrens, the Zettelkasten workflow begins with fleeting notes. These may be rewritten as literature notes or as main notes. When one’s thoughts are fully formed as if for print, the preliminary steps can be skipped, and one writes a main note directly (Ahrens 2017, 23). 
-
-Ahrens misses an opportunity to revisit Luhmann’s workflow in terms of the descriptive categories he identifies and to relate Luhmann’s workflow to the workflow he presents in section 2.1 (Ahrens 2017, 23). Examples and diagrams of the workflow would have helped.
+For Ahrens, the Zettelkasten workflow begins with fleeting notes. These may be rewritten as literature notes or as main notes. When one’s thoughts are fully formed as if for print, the preliminary steps can be skipped, and one writes a main note directly (Ahrens 2017, 23).
 
 ## Note categories in detail
 
@@ -70,7 +68,7 @@ The term “literature note” derives from the note cards on which Niklas Luhma
 
 Main notes are the permanent notes in the slip-box. Ahrens refers to “the main notes in the slip-box” in exactly one place (Ahrens 2017, 44). Ahrens’s categories imply the definition: a main note is a permanent note that is not a literature note.
 
-Ahrens does not provide examples of main notes or a standard template for them. I offer a template at [Zettel](https://github.com/flengyel/Zettel).
+The first edition of _How to Take Smart Notes_ does not provide examples of main notes or a standard template for them (Ahrens 2017). The second edition of _How to Take Smart Notes_ provides samples of Luhmann's note cards but does not provide a standard template (Ahrens 2022). I offer my template at [Zettel](https://github.com/flengyel/Zettel).
 
 ### Project notes
 
