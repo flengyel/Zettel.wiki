@@ -1,4 +1,4 @@
-This page documents some of the software configuration files used with the [Zettelkasten software inventory].
+This page documents some of the software configuration files used with the [[Zettelkasten software inventory]].
 
 ### Obsidian Templater templates
 
