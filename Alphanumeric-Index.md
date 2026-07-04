@@ -10,37 +10,38 @@ Obsidian's graph view also gives a visual check on the same links. A note that l
 
 Zettlr has a similar explicit-link facility. Opening an index page and viewing the related Files pane displays the links pointing to the index page.
 
-## Link form
+## Index-entry link form
 
-Index entries may use an ID-only WikiLink followed by the title as ordinary text, or a pipe-style WikiLink with the title as display text:
+This section concerns index-entry lines: links from ordinary notes to reserved index notes, or links among the reserved index notes themselves.
+
+For generated index entries, the repository uses an ID-only WikiLink followed by the index title as ordinary text:
 
 ```markdown
 [[<ID>]] <TITLE>  
-[[<ID>|<TITLE>]]  
 ```
 
-In the ID-only form, there is one separator space between the WikiLink and the title. The two trailing spaces are at the end of each line, after the title or after a titleless WikiLink. They are Markdown hard-break spaces; they keep consecutive index links on separate rendered lines.
+That line has one ordinary separator space between the WikiLink and the index title. The two trailing spaces are at the end of the line, after the title or after a titleless WikiLink. They are Markdown hard-break spaces; they keep consecutive index links on separate rendered lines.
 
-For index notes, the ID-only form has a portability advantage because the link target remains the complete contents of the WikiLink and the title remains searchable plain text:
+For index entries, the ID-only form has a portability advantage because the link target remains the complete contents of the WikiLink and the index title remains searchable plain text:
 
 ```markdown
 [[0000.0000.0ABC]] A-B-C  
 [[0000.0000.0DEF]] D-E-F  
 ```
 
-A link line without title text follows the same line-break convention; the two spaces still occur at line end:
+A titleless index-entry line follows the same line-break convention; the two spaces still occur at line end:
 
 ```markdown
 [[0000.0000.0000]]  
 ```
 
-The pipe-style form is also valid in tools that support alias or display text:
+A pipe-style form can also identify the same index note in tools that support alias or display text:
 
 ```markdown
 [[0000.0000.0ABC|A-B-C]]  
 ```
 
-The choice is a convention, not a requirement of the index scheme. The index mechanism depends on the link target resolving to the reserved index ID. When interoperability is more important than display compactness, the ID-only form is the safer convention.
+The distinction is a convention for index entries, not a rule for all WikiLinks. The index mechanism depends on the link target resolving to the reserved index ID. When interoperability is more important than display compactness, the ID-only index-entry form is the safer convention.
 
 ## Reserved index notes
 
@@ -99,7 +100,7 @@ The script behavior is deliberately narrow:
 - never overwrites existing notes;
 - creates the master `INDEX` note with links to all subordinate index notes under `SEE ALSO`;
 - creates each subordinate index note with a link back to `INDEX` under `SEE ALSO`;
-- writes index links as ID-only WikiLinks followed by one separator space, plain title text, and two trailing Markdown hard-break spaces;
+- writes index-entry lines as ID-only WikiLinks followed by one separator space, plain index-title text, and two trailing Markdown hard-break spaces;
 - does not inspect, validate, or constrain ordinary note IDs.
 
 On an existing populated vault, the script only creates missing reserved index files. Existing index notes are left untouched.
