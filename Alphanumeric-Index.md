@@ -12,27 +12,35 @@ Zettlr has a similar explicit-link facility. Opening an index page and viewing t
 
 ## Link form
 
-Use an ID-only WikiLink followed by the title as plain text:
+Index entries may use an ID-only WikiLink followed by the title as ordinary text, or a pipe-style WikiLink with the title as display text:
 
-```text
-[[<ID>]]  <TITLE>  
+```markdown
+[[<ID>]] <TITLE>  
+[[<ID>|<TITLE>]]  
 ```
 
-The two spaces after the closing double brackets separate the WikiLink from the title text. The two spaces at the end of the line request a hard line break in Markdown previewers that follow the usual two-space line-break convention.
+In the ID-only form, there is one separator space between the WikiLink and the title. The two trailing spaces are at the end of each line, after the title or after a titleless WikiLink. They are Markdown hard-break spaces; they keep consecutive index links on separate rendered lines.
 
-Use this form for index entries:
+For index notes, the ID-only form has a portability advantage because the link target remains the complete contents of the WikiLink and the title remains searchable plain text:
 
-```text
-[[0000.0000.0ABC]]  A-B-C  
+```markdown
+[[0000.0000.0ABC]] A-B-C  
+[[0000.0000.0DEF]] D-E-F  
 ```
 
-Avoid this form in new index entries:
+A link line without title text follows the same line-break convention; the two spaces still occur at line end:
 
-```text
-[[0000.0000.0ABC|A-B-C]]
+```markdown
+[[0000.0000.0000]]  
 ```
 
-Obsidian and Zettlr both support pipe-style internal-link titles, but `[[<ID>]]  <TITLE>` keeps the target inside the WikiLink and the display title outside it. That is easier for simple WikiLink parsers and plain-text search tools to tolerate.
+The pipe-style form is also valid in tools that support alias or display text:
+
+```markdown
+[[0000.0000.0ABC|A-B-C]]  
+```
+
+The choice is a convention, not a requirement of the index scheme. The index mechanism depends on the link target resolving to the reserved index ID. When interoperability is more important than display compactness, the ID-only form is the safer convention.
 
 ## Reserved index notes
 
@@ -63,8 +71,8 @@ For a note whose title includes words beginning with `P`, `R`, or `S`, the `SEE 
 ```markdown
 ## SEE ALSO
 
-[[0000.0000.0PQR]]  P-Q-R  
-[[0000.0000.0STU]]  S-T-U  
+[[0000.0000.0PQR]] P-Q-R  
+[[0000.0000.0STU]] S-T-U  
 ```
 
 Those links create explicit references to the `P-Q-R` and `S-T-U` index notes. Opening either index note in Obsidian shows the note under linked mentions. Searching for `P-Q-R`, `S-T-U`, or the corresponding index IDs also finds the note because the title text is present outside the WikiLink.
@@ -91,7 +99,7 @@ The script behavior is deliberately narrow:
 - never overwrites existing notes;
 - creates the master `INDEX` note with links to all subordinate index notes under `SEE ALSO`;
 - creates each subordinate index note with a link back to `INDEX` under `SEE ALSO`;
-- writes index links in the `[[<ID>]]  <TITLE>` form;
+- writes index links as ID-only WikiLinks followed by one separator space, plain title text, and two trailing Markdown hard-break spaces;
 - does not inspect, validate, or constrain ordinary note IDs.
 
 On an existing populated vault, the script only creates missing reserved index files. Existing index notes are left untouched.
@@ -99,9 +107,12 @@ On an existing populated vault, the script only creates missing reserved index f
 ## References
 
 - [Zettel README](https://github.com/flengyel/Zettel)
-- [Obsidian: Link notes](https://obsidian.md/help/link-notes)
+- [Obsidian: Internal links](https://obsidian.md/help/links)
 - [Obsidian: Backlinks](https://obsidian.md/help/plugins/backlinks)
 - [Obsidian: Graph view](https://obsidian.md/help/plugins/graph)
 - [Obsidian: Search](https://obsidian.md/help/plugins/search)
 - [Zettlr: Zettelkasten methods](https://docs.zettlr.com/en/pkms/zkn-method/)
 - [Zettlr: Related Files](https://docs.zettlr.com/en/sidebar/related-files/)
+- [Pandoc User's Guide: WikiLink extensions](https://pandoc.org/MANUAL.html#extension-wikilinks_title_after_pipe)
+- [CommonMark: Hard line breaks](https://spec.commonmark.org/current/#hard-line-breaks)
+- [markdownlint MD009: Trailing spaces](https://github.com/DavidAnson/markdownlint/blob/main/doc/md009.md)
