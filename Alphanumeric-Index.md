@@ -24,12 +24,16 @@ That line has one ordinary separator space between the WikiLink and the index ti
 
 For example:
 
+```markdown
 [[0000.0000.0ABC]] A-B-C  
 [[0000.0000.0DEF]] D-E-F  
+```
 
 A pipe-style WikiLink identifies the same index note in tools that support alias or display text:
 
+```markdown
 [[0000.0000.0ABC|A-B-C]]  
+```
 
 Within this WikiLink-based index, the ID-only form is the more conservative convention: `[[<ID>]] <TITLE>` requires only the simple bracketed target form, while `[[<ID>|<TITLE>]]` requires alias/display-text handling, whose syntax is supported by tools such as Obsidian and Zettlr but is configurable or extension-dependent rather than a Markdown standard.
 
