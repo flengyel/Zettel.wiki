@@ -11,7 +11,6 @@ The repository contains the source-controlled artifacts. The Wiki explains how t
 - [[Alphanumeric Index]] — reserved index-note scheme used with WikiLinks, linked mentions, graph view, and search.
 - [[From Fleeting Notes to Project Notes]] — terminology and workflow distinctions among fleeting notes, literature notes, main notes, and project notes.
 - [[Why create a Zettelkasten]] — motivation for maintaining a Zettelkasten.
-- [[Suggestions for Maintaining a Digital Zettelkasten]] — maintenance practices for a digital Zettelkasten.
 
 ## License
 
