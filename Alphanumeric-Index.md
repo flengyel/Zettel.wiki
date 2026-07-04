@@ -20,7 +20,7 @@ For generated index entries, the repository uses an ID-only WikiLink followed by
 [[<ID>]] <TITLE>  
 ```
 
-That line has one ordinary separator space between the WikiLink and the index title. The two trailing spaces are at the end of the line, after the title or after a titleless WikiLink. They are Markdown hard-break spaces; they keep consecutive index links on separate rendered lines.
+That line has one ordinary separator space between the WikiLink and the index title. The two trailing spaces are Markdown hard-break spaces at the end of each generated index-entry line; they keep consecutive index links on separate rendered lines.
 
 For example:
 
@@ -31,7 +31,7 @@ A pipe-style WikiLink identifies the same index note in tools that support alias
 
 [[0000.0000.0ABC|A-B-C]]  
 
-When interoperability is more important than display compactness, the ID-only index-entry form is the safer convention.
+For WikiLink-aware tools, the ID-only index-entry form is the safer portable convention: `[[<ID>]]` uses the simple bracketed-target form, while `[[<ID>|<TITLE>]]` relies on alias or display-text syntax implemented differently across tools. In this index, the WikiLink target is the reserved index-note ID, and the title remains ordinary searchable text.
 
 ## Reserved index notes
 
