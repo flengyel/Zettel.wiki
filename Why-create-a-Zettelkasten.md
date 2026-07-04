@@ -1,3 +1,5 @@
+This page explains why I maintain a digital Zettelkasten and why I document its supporting system publicly. The purpose is long-term writing and research. The repository and Wiki make the supporting apparatus inspectable: note format, templates, scripts, software inventory, configuration, and examples.
+
 ## The siren song of brain prosthetics
 
 For me, the Zettelkasten is the system of last resort for writing and research. I've tried index cards, blogs, Kanban boards, journals, mind maps, structured procrastination, spaced-repetition algorithms for long-term memory, dual-N-back for short-term memory, transcranial direct-current stimulation, URL bookmarking sites, flashcards, incremental reading in SuperMemo, Scrivener, emails to myself, and wikis. Wikis were the most effective of these until they ran out of gas. Still, the siren song of brain prosthetics, ringing like the tinnitus in my ears, led me to the Zettelkasten, the only system I've tried with any staying power.
