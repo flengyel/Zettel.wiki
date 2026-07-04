@@ -11,7 +11,7 @@ By contrast, the usual methods prepare students for employment as mental technic
 
 ## Don't believe the hype
 
-With its protean capacity to co-opt anything for profit, the market tells another story. Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The term "personal knowledge management" is non-neutral, given its marketing toward professionals seeking to enhance productivity, efficiency, and practical outcomes.
+With its protean capacity to co-opt anything for profit, the market tells another story. Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals seeking efficiency, practical outcomes, and competitive advantage.
 
 The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](https://github.com/flengyel/Zettel.wiki) were designed to resist the pull toward instrumentalism and to prefer inspectable artifacts to anecdotal productivity hacks and heuristics. Time will tell whether their design choices and methodological commitments succeed.
 
