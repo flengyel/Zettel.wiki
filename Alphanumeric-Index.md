@@ -22,26 +22,16 @@ For generated index entries, the repository uses an ID-only WikiLink followed by
 
 That line has one ordinary separator space between the WikiLink and the index title. The two trailing spaces are at the end of the line, after the title or after a titleless WikiLink. They are Markdown hard-break spaces; they keep consecutive index links on separate rendered lines.
 
-For index entries, the ID-only form has a portability advantage because the link target remains the complete contents of the WikiLink and the index title remains searchable plain text:
+For example:
 
-```markdown
 [[0000.0000.0ABC]] A-B-C  
 [[0000.0000.0DEF]] D-E-F  
-```
 
-A titleless index-entry line follows the same line-break convention; the two spaces still occur at line end:
+A pipe-style WikiLink identifies the same index note in tools that support alias or display text:
 
-```markdown
-[[0000.0000.0000]]  
-```
-
-A pipe-style form can also identify the same index note in tools that support alias or display text:
-
-```markdown
 [[0000.0000.0ABC|A-B-C]]  
-```
 
-The distinction is a convention for index entries, not a rule for all WikiLinks. The index mechanism depends on the link target resolving to the reserved index ID. When interoperability is more important than display compactness, the ID-only index-entry form is the safer convention.
+When interoperability is more important than display compactness, the ID-only index-entry form is the safer convention.
 
 ## Reserved index notes
 
