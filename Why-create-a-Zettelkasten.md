@@ -1,5 +1,3 @@
-This page explains why I maintain a digital Zettelkasten and why I document its supporting system publicly. The purpose is long-term writing and research. The repository and Wiki make the supporting apparatus inspectable: note format, templates, scripts, software inventory, configuration, and examples.
-
 ## The siren song of brain prosthetics
 
 For me, the Zettelkasten is the system of last resort for writing and research. I've tried index cards, blogs, Kanban boards, journals, mind maps, structured procrastination, spaced-repetition algorithms for long-term memory, dual-N-back for short-term memory, transcranial direct-current stimulation, URL bookmarking sites, flashcards, incremental reading in SuperMemo, Scrivener, emails to myself, and wikis. Wikis were the most effective of these until they ran out of gas. Still, the siren song of brain prosthetics, ringing like the tinnitus in my ears, led me to the Zettelkasten, the only system I've tried with any staying power.
@@ -11,10 +9,4 @@ According to S&ouml;nke Ahrens in _How to Take Smart Notes, 2nd Ed_, the Zettelk
 ## Don't believe the hype
 
 With its protean capacity to co-opt anything for profit, the market tells another story. Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The term "personal knowledge management" is non-neutral, given its marketing toward professionals seeking to enhance productivity, efficiency, and practical outcomes. However, the [[Zettelkasten software inventory]] makes no distinction between intellectuals and mental technicians.
-
-## More on the Zettelkasten Method
-
-Dan Allosso discusses the Zettelkasten method in [How to Make Notes and Write](https://docdrop.org/download_annotation_doc/How-to-Make-Notes-and-Write---Allosso-Dan-jzdq8.pdf)
-
-Bob Doto uses his Zettelkasten to support his spiritual practice and provides illustrations in _A System for Writing_. 
 
