@@ -31,7 +31,7 @@ A pipe-style WikiLink identifies the same index note in tools that support alias
 
 [[0000.0000.0ABC|A-B-C]]  
 
-For WikiLink-aware tools, the ID-only index-entry form is the safer portable convention: `[[<ID>]]` uses the simple bracketed-target form, while `[[<ID>|<TITLE>]]` relies on alias or display-text syntax implemented differently across tools. In this index, the WikiLink target is the reserved index-note ID, and the title remains ordinary searchable text.
+Within this WikiLink-based index, the ID-only form is the more conservative convention: `[[<ID>]] <TITLE>` requires only the simple bracketed target form, while `[[<ID>|<TITLE>]]` requires alias/display-text handling, whose syntax is supported by tools such as Obsidian and Zettlr but is configurable or extension-dependent rather than a Markdown standard.
 
 ## Reserved index notes
 
