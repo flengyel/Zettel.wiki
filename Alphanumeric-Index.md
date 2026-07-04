@@ -8,7 +8,7 @@ Obsidian's linked mentions provide the main index mechanism. A note that contain
 
 Obsidian's graph view also gives a visual check on the same links. A note that links to an index note appears as connected to that index note in the graph. Obsidian search can also find index references directly, either by searching for the index ID or by searching for the plain title text placed after the WikiLink.
 
-Zettlr has a similar explicit-link facility. It supports internal links and file IDs, and its Related Files sidebar treats explicit links as strong relationship signals. Its behavior is not identical to Obsidian's linked-mentions panel, but the same reserved index links remain useful as explicit inbound links.
+Zettlr has a similar explicit-link facility. Opening an index page and viewing the related Files pane displays the links pointing to the index page.
 
 ## Link form
 
