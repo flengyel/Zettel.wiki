@@ -66,13 +66,13 @@ then opens the linked note, reads its `title:` field, strips the leading ID when
 [[CATS.1.0.24.0416]] Loose ends and co-loose coends
 ```
 
-For `SEE ALSO` lines, use the portable index-link form:
+For index-entry lines under `SEE ALSO`, use the ID-only form:
 
 ```markdown
-[[<ID>]]  <TITLE>  
+[[<ID>]] <TITLE>  
 ```
 
-The WikiLink target remains ID-only, the title remains plain text outside the WikiLink, two spaces follow the closing `]]`, and two trailing spaces request a Markdown hard line break in previewers that implement that rule.
+The WikiLink target remains ID-only, the title remains plain text outside the WikiLink, one ordinary separator space follows the closing `]]`, and two trailing spaces request a Markdown hard line break in previewers that implement that rule.
 
 ## Pandoc executable
 
@@ -208,5 +208,7 @@ Test-Path "$env:USERPROFILE\mytexmf\tex\latex\templates\template.tex"
 Test-Path "$env:USERPROFILE\mytexmf\tex\latex\mystylefiles\LatexColors.incl.sty"
 
 kpsewhich LatexColors.incl.sty
+kpsewhich template.tex
+kpsewhich -var-value=TEXMFHOME
 initexmf --update-fndb
 ```
