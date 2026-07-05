@@ -35,7 +35,7 @@ A pipe-style WikiLink identifies the same index note in tools that support alias
 [[0000.0000.0ABC|A-B-C]]  
 ```
 
-The ID-only index-entry form is the lower-assumption WikiLink convention: `[[<ID>]] <TITLE>` uses the simple bracketed-target form recognized by WikiLink-aware tools, while `[[<ID>|<TITLE>]]` depends on alias or display-text rules that vary by application; neither form is part of CommonMark Markdown.
+The ID-only index-entry form is the more conservative WikiLink convention: `[[<ID>]] <TITLE>` uses the simple bracketed-target form recognized by WikiLink-aware tools, while `[[<ID>|<TITLE>]]` depends on alias or display-text rules that vary by application; neither form is part of [CommonMark Markdown](https://commonmark.org/).
 
 ## Reserved index notes
 
