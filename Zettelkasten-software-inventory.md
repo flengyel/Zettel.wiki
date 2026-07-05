@@ -1,6 +1,6 @@
 This page records the software inventory, synchronization components, repository tools, documentation, and support files used with my digital Zettelkasten.
 
-Last checked: 2026-07-05T15:14:42-04:00
+Last checked: 2026-07-05T15:29:37-04:00
 
 ## Zettelkasten software
 
@@ -86,6 +86,8 @@ Files that support note creation, validation, export, Wiki publishing, or bootst
 | `python/zettel_validate.py` | validates completed Markdown Zettels | present |
 | `python/test_zettel_validate.py` | validator unit tests | present |
 | `python/gen_software_components.py` | generates the software inventory Wiki page from MANIFEST.software.yaml | present |
+| `python/test_gen_software_components.py` | software inventory generator unit tests | present |
+| `python/test_manifest_repository_files.py` | manifest repository-file coverage tests | present |
 | `pandoc/template.tex` | modified Pandoc LaTeX template | present |
 | `LaTeX/LatexColors.incl.sty` | LaTeX color style file | present |
 | `scripts/create-index-notes.bat` | creates missing reserved alphanumeric index notes for a new Zettelkasten | present |
@@ -103,6 +105,8 @@ Markdown documentation for the note format, repository scripts, and generated re
 | `doc/create-index-notes.bat.md` | documentation for scripts/create-index-notes.bat | present |
 | `doc/publish-software-inventory.ps1.md` | documentation for scripts/publish-software-inventory.ps1 | present |
 | `doc/publish-software-inventory.cmd.md` | documentation for scripts/publish-software-inventory.cmd | present |
+| `doc/test_gen_software_components.py.md` | documentation for python/test_gen_software_components.py | present |
+| `doc/test_manifest_repository_files.py.md` | documentation for python/test_manifest_repository_files.py | present |
 
 ## Local diagnostics
 
@@ -112,6 +116,7 @@ Local scripts for inspecting the vault. These may contain local paths and are no
 |---|---|---|
 | `python/zk_validation_stats.py` | local validation/statistics script | present |
 | `python/word_count_histogram.py` | local word-count histogram script | present |
+| `python/output.png` | local word-count histogram output image | present |
 
 ## Notes
 
