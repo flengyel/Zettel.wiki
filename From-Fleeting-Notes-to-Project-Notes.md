@@ -22,7 +22,7 @@ For purposes of this review, the Zettelkasten proper consists of a reference man
 
 Ahrens also lists something to write with, something to write on, and an editor (Ahrens 2017, 29–31). In software, the editor is usually combined with the slip-box. Temporary capture media belong to the workflow.
 
-Fleeting notes are disposable inputs to the Zettelkasten workflow. 
+Fleeting notes are disposable inputs to the Zettelkasten workflow.
 
 ### Workflow
 
@@ -76,9 +76,9 @@ The first edition of _How to Take Smart Notes_ does not provide examples of main
 
 Ahrens mentions project notes in four places (Ahrens 2017, 42, 45, 46, 71). These notes do not have a standard format and reside outside the Zettelkasten for writing projects that use the Zettelkasten (Ahrens 2017, 23).
 
-## Acknowledgements
+## Acknowledgement
 
-I wish to thank @taurusnoises for professional editorial assistance and encouragement. He offered his assistance, he said, to have somewhere to refer people puzzled by the terms Ahrens uses. In the original Zettelkasten.de discussion he also wrote that the article might help with his own newcomer-facing primer and that he would "[try and find a way to quote and cite](https://forum.zettelkasten.de/discussion/comment/14178/#Comment_14178)" me. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
+I wish to thank @taurusnoises from the [Zettelkasten.de forum](https://forum.zettelkasten.de) for professional editorial assistance and encouragement. He offered his assistance, he said, to have somewhere to refer people puzzled by the terms Ahrens uses. In the original Zettelkasten.de discussion he also wrote that the article might help with his own newcomer-facing primer and that he would "[try and find a way to quote and cite](https://forum.zettelkasten.de/discussion/comment/14178/#Comment_14178)" me. @zk_1000 alerted me to the term “fleeting literature note” and pointed out that permanent notes subsume literature notes. @ctietze suggested additional citations.
 
 ## References
 
