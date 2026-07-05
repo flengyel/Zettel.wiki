@@ -38,7 +38,7 @@ For Ahrens, the Zettelkasten workflow begins with fleeting notes. These may be r
 
 ## Note categories in detail
 
-The table summarizes the taxonomy; the following sections give the textual basis, boundary cases, and workflow implications for each category.
+The taxonomy table summarizes the categories; the following sections give the textual basis, boundary cases, and workflow implications for each category.
 
 ### Fleeting notes
 
