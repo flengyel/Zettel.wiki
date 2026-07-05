@@ -4,7 +4,7 @@ For me, the Zettelkasten is the system of last resort for writing and research. 
 
 ## Epistemic and Non-Epistemic Ends
 
-According to S&ouml;nke Ahrens in _How to Take Smart Notes, 2nd Ed_, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it (Ahrens 2022, pp. 2-3). Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative (Ahrens 2022, pp. 44-46). While Ahrens critiques ineffective study methods and the lack of integration between note-taking, thinking, and writing in traditional education, he wants to cultivate intellectuals who follow ideas wherever they lead. He claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer.
+According to S&ouml;nke Ahrens in _How to Take Smart Notes, 2nd Ed_, the Zettelkasten promises to spare the writer the existential horror of the blank page and a blank mind to accompany it (Ahrens, 2022, pp. 2-3). Ahrens is critical of standard educational approaches to academic writing and proposes the Zettelkasten as an alternative (Ahrens 2022, pp. 44-46). While Ahrens critiques ineffective study methods and the lack of integration between note-taking, thinking, and writing in traditional education, he wants to cultivate intellectuals who follow ideas wherever they lead. He claims that the Zettelkasten is suited to exploratory reading and writing in preparation for projects that interest the writer.
 
 By contrast, the usual methods prepare students for employment as mental technicians who must write about topics of interest to their employers. I owe the distinction between intellectuals, who follow ideas wherever they may lead, and mental technicians, who direct their attention to external, non-epistemic ends, to Richard Hofstadter in _Anti-Intellectualism in American Life_ (Hofstadter, 1963, pp. 26–27). The demarcation between intellectuals and mental technicians is permeable: there is no definite boundary separating them; the difference is teleological, in application (Hofstadter, 1963, p. 428). While both intellectuals and mental technicians may follow the epistemic values of learning, knowledge, understanding, and the desire for these (Leiter, 2012), the mental technician _qua_ mental technician subordinates the pursuit of knowledge to instrumental, non-epistemic ends.
 
@@ -16,8 +16,6 @@ With its protean capacity to co-opt anything for profit, the market tells anothe
 The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](https://github.com/flengyel/Zettel.wiki) were designed to resist the pull toward instrumentalism and to prefer inspectable artifacts to anecdotal productivity hacks and heuristics. Time will tell whether their design choices and methodological commitments succeed.
 
 ## References
-
-Ahrens, Sönke. 2017. How to take smart notes: one simple technique to boost writing, learning and thinking: for students, academics and nonfiction book writers. CreateSpace.
 
 Ahrens, Sönke. 2022. How to take smart notes: one simple technique to boost writing, learning and thinking. 2nd edition, revised and expanded edition. Sönke Ahrens.
 
