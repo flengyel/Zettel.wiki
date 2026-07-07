@@ -11,7 +11,7 @@ By contrast, the usual methods prepare students for employment as mental technic
 
 ## Don't believe the hype
 
-With its protean capacity to co-opt anything for profit, [the market tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals.
+With its protean capacity to co-opt anything for profit, the market [tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals.
 
 The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](https://github.com/flengyel/Zettel.wiki) were designed to resist the pull toward instrumentalism and to prefer inspectable artifacts to anecdotal productivity hacks and heuristics. After all, we're talking about note taking.
 
