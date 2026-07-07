@@ -17,7 +17,7 @@ The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](ht
 
 ## References
 
-Ahrens, Sönke. 2022. How to take smart notes: one simple technique to boost writing, learning and thinking. 2nd edition, revised and expanded edition. Sönke Ahrens.
+Ahrens, S&ouml;nke. 2022. How to take smart notes: one simple technique to boost writing, learning and thinking. 2nd edition, revised and expanded edition.
 
 Hofstadter, Richard. 1963. Anti-Intellectualism in American Life. Vintage Books.
 
