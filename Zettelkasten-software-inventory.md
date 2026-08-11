@@ -1,6 +1,6 @@
 This page records the software inventory, synchronization components, repository tools, documentation, and support files used with my digital Zettelkasten.
 
-Last checked: 2026-07-07T10:07:30-04:00
+Last checked: 2026-08-11T15:38:27-04:00
 
 ## Zettelkasten software
 
@@ -9,7 +9,7 @@ Software used directly with the Zettelkasten.
 | Component | Role | Version/status |
 |---|---|---|
 | Obsidian | note editor and slip-box interface | 1.12.7 |
-| Zotero | reference manager | 9.0.5 |
+| Zotero | reference manager | 9.0.6 |
 | Better BibTeX | Zotero add-on for stable citation keys and bibliography export | manual |
 
 ## Obsidian plugins
@@ -38,10 +38,11 @@ Plugins installed inside the Obsidian vault.
 | Pandoc Reference List | Displays a formatted reference in the sidebar for each pandoc citekey present in the current document. | 2.0.25 |
 | Paste URL into selection | Paste URL "into" selected text to create markdown links. | 1.11.4 |
 | Periodic Notes | Create/manage your daily, weekly, and monthly notes | 0.0.17 |
-| QuickAdd | Quickly add new pages or content to your vault. | 2.12.3 |
+| QuickAdd | Quickly add new pages or content to your vault. | 2.19.1 |
 | Readability Score | Score the readabilty of your writing using the Flesch Reading Ease (FRE) formula. | 0.1.5 |
+| RSS Dashboard | A dashboard for organizing and consuming RSS feeds, YouTube channels, and podcasts with smart tagging, media playback, and seamless content flow. | 2.5.0 |
 | Style Settings | Offers controls for adjusting theme, plugin, and snippet CSS variables. | 1.0.9 |
-| Templater | Advanced templating and automation using handlebars-like syntax. | 2.20.6 |
+| Templater | Advanced templating and automation using handlebars-like syntax. | 2.24.3 |
 | TikZJax | Render LaTeX and TikZ diagrams in your notes | 0.5.2 |
 | Zotero Integration | Insert and import citations, bibliographies, notes, and PDF annotations from Zotero. | 3.2.1 |
 
@@ -71,8 +72,8 @@ Software used to maintain this repository and generated Wiki documentation. Thes
 | Component | Role | Version/status |
 |---|---|---|
 | Python | repository tooling | Python 3.14.4 |
-| Git | repository and Wiki updates | git version 2.55.0.windows.1 |
-| Visual Studio Code | editing repository scripts, templates, and Markdown files | 1.127 |
+| Git | repository and Wiki updates | git version 2.55.0.windows.3 |
+| Visual Studio Code | editing repository scripts, templates, and Markdown files | 1.132 |
 
 ## Repository support files
 
@@ -89,6 +90,8 @@ Files that support note creation, validation, export, Wiki publishing, or bootst
 | `python/test_zettel_validate.py` | validator unit tests | present |
 | `python/zettel_repair.py` | repairs selected structural issues in Markdown Zettels | present |
 | `python/test_zettel_repair.py` | repair tool unit tests | present |
+| `python/zettel_diagnostics.py` | read-only validation, word-count, CSV, Markdown, and optional plot diagnostics for Markdown Zettels | present |
+| `python/test_zettel_diagnostics.py` | diagnostic script unit tests | present |
 | `python/gen_software_components.py` | generates the software inventory Wiki page from MANIFEST.software.yaml | present |
 | `python/test_gen_software_components.py` | software inventory generator unit tests | present |
 | `python/test_manifest_repository_files.py` | manifest repository-file coverage tests | present |
@@ -107,21 +110,12 @@ Markdown documentation for the note format, repository scripts, and generated re
 | `README.md` | Markdown note-format specification and repository overview | present |
 | `doc/zettel_validate.py.md` | documentation for python/zettel_validate.py | present |
 | `doc/zettel_repair.py.md` | documentation for python/zettel_repair.py | present |
+| `doc/zettel_diagnostics.py.md` | documentation for python/zettel_diagnostics.py | present |
 | `doc/create-index-notes.bat.md` | documentation for scripts/create-index-notes.bat | present |
 | `doc/publish-software-inventory.ps1.md` | documentation for scripts/publish-software-inventory.ps1 | present |
 | `doc/publish-software-inventory.cmd.md` | documentation for scripts/publish-software-inventory.cmd | present |
 | `doc/test_gen_software_components.py.md` | documentation for python/test_gen_software_components.py | present |
 | `doc/test_manifest_repository_files.py.md` | documentation for python/test_manifest_repository_files.py | present |
-
-## Local diagnostics
-
-Local scripts for inspecting the vault. These may contain local paths and are not portable tools.
-
-| Path | Role | Status |
-|---|---|---|
-| `python/zk_validation_stats.py` | local validation/statistics script | present |
-| `python/word_count_histogram.py` | local word-count histogram script | present |
-| `python/output.png` | local word-count histogram output image | present |
 
 ## Notes
 
