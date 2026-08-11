@@ -143,19 +143,6 @@ opposite point: the meaning of *Zettel*, *Zettelkasten*, and related practices
 is supplied by use and context, not by one Boolean test covering every
 historical object and every application of the words.
 
-## Conclusion
-
-*Zettelkasten* has central exemplars and contested boundaries. Luhmann's
-collections provide the historical center; Ahrens provides an influential
-workflow account whose terminology can be systematized; paper and software
-systems provide implementation cases at varying distances from those anchors.
-The resulting comparisons are meaningful without a universal checklist.
-
-The absence of an agreed Boolean classification rule therefore does not show
-that the term lacks a common understanding. It shows that the common
-understanding is organized around examples, relations, and uses rather than a
-sharp boundary.
-
 ## References
 
 - Ahrens, Sönke. *How to Take Smart Notes*. 2017; second edition, 2022.
