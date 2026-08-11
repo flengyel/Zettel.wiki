@@ -91,7 +91,7 @@ differ.
 ## Common understanding without a Boolean test
 
 Common understanding does not require a generally accepted predicate
-$Z(x)$ that classifies every possible object as either a Zettelkasten or not
+$Z(x)$ that classifies every possible object $x$ as either a Zettelkasten or not
 a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
