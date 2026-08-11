@@ -102,9 +102,9 @@ yes-or-no criterion and $U$ means that it has a shared practical and
 inferential understanding, then
 
 $$
-U \not\!\Rightarrow B
+U \not\Rightarrow B
 \qquad\text{and consequently}\qquad
-\neg B \not\!\Rightarrow \neg U.
+\neg B \not\Rightarrow \neg U.
 $$
 
 The absence of an agreed criterion establishes only the absence of an agreed
