@@ -58,9 +58,9 @@ physical and organizational mechanisms.
 On this account, the category exhibits prototype effects: some cases are
 treated as more central or representative than others. This descriptive claim
 does not require the stronger psychological hypothesis that speakers represent
-the category by one abstract prototype. The historical cases doing the
-explanatory work here are exemplars; the category itself is connected by
-overlapping similarities.
+the category by one abstract prototype. Here *exemplar* denotes a historically
+given reference case, not a claim about how speakers store or retrieve
+categories. The category itself is connected by overlapping similarities.
 
 Relevant resemblance is determined by the context of comparison. A box of
 blank cards resembles Luhmann's collections materially but not as an
@@ -96,26 +96,25 @@ a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
 
-The logical point is:
-
-1. A generally accepted necessary-and-sufficient criterion would determine a
-   common extension of the term.
-2. Shared understanding can exist without such a criterion.
-3. Therefore, the absence of an agreed criterion does not imply the absence of
-   shared understanding.
-
-In symbols, if $B$ means that a discourse community accepts a common
-yes-or-no criterion and $U$ means that it has a shared practical and
-inferential understanding, then
+The logical point is that shared understanding can exist without an agreed
+necessary-and-sufficient criterion. If $B$ means that a discourse community
+accepts a common yes-or-no criterion and $U$ means that it has a shared
+practical and inferential understanding, then
 
 $$
-U \not\Rightarrow B
-\qquad\text{and consequently}\qquad
+U \not\Rightarrow B.
+$$
+
+Since $U \Rightarrow B$ and $\neg B \Rightarrow \neg U$ are contrapositives,
+this is equivalent to
+
+$$
 \neg B \not\Rightarrow \neg U.
 $$
 
-The absence of an agreed criterion establishes only the absence of an agreed
-treatment of every boundary case.
+The absence of an agreed Boolean criterion establishes only that no such
+criterion is agreed; it does not determine how much agreement exists about
+either central or boundary cases.
 
 ## Scope and polysemy
 
@@ -135,8 +134,8 @@ of a shared subject.
 
 There is a pertinent historical irony. Wittgenstein's *Zettel*, first
 published in 1967 and edited by G. E. M. Anscombe and G. H. von Wright, was
-made from fragments that Wittgenstein had cut from typescripts and left in a
-box-file. The editors report that some other fragments were handwritten,
+made from fragments Wittgenstein had left in a box-file, most of them cut from
+his typescripts. The editors report that some other fragments were handwritten,
 apparently to supplement remarks on particular subjects already preserved in
 the box. Peter Geach arranged the cuttings, some of which had been clipped
 together while others remained loose.
