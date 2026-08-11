@@ -77,7 +77,7 @@ common understanding. Consider statements such as:
 - “Obsidian can be used as a Zettelkasten.”
 - “zkn3 is closer to a traditional card index.”
 
-If _Zettelkasten_ supplied no common comparison space, these statements would
+If _Zettelkasten_ supplied no shared basis for comparison, these statements would
 be arbitrary juxtapositions. They are not. Readers understand both the
 comparisons and the grounds on which someone might dispute them.
 
