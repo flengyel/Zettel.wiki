@@ -134,7 +134,7 @@ of a shared subject.
 
 ## Wittgenstein's _Zettel_
 
-Wittgenstein supplies the figure from which this book’s title is borrowed. 
+Wittgenstein supplies a figure worth recalling. 
 In the _Philosophical Investigations_ §293, everyone has a box, everyone calls the 
 thing in it a “beetle,” and no one can look into anyone else’s box. The boxes might 
 contain different things, or nothing at all, without affecting the word’s use. 
