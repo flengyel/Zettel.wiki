@@ -134,13 +134,13 @@ of a shared subject.
 
 ## Wittgenstein's *Zettel*
 
-Wittgenstein also supplies the figure from which this book’s title is borrowed. 
-In the Philosophical Investigations §293, everyone has a box, everyone calls the 
+Wittgenstein supplies the figure from which this book’s title is borrowed. 
+In the _Philosophical Investigations_ §293, everyone has a box, everyone calls the 
 thing in it a “beetle,” and no one can look into anyone else’s box. The boxes might 
 contain different things, or nothing at all, without affecting the word’s use. 
 The private object drops out of the language-game.
 
-There is a pertinent historical irony. Wittgenstein's *Zettel*, first
+There is a pertinent historical irony. Wittgenstein's _Zettel_, first
 published in 1967 and edited by G. E. M. Anscombe and G. H. von Wright, was
 made from fragments Wittgenstein had left in a box-file, most of them cut from
 his typescripts. The editors report that some other fragments were handwritten,
@@ -148,20 +148,19 @@ apparently to supplement remarks on particular subjects already preserved in
 the box. Peter Geach arranged the cuttings, some of which had been clipped
 together while others remained loose.
 
-The philosopher whose account of family resemblance is routinely used to
-explain classification without necessary-and-sufficient conditions therefore
-kept *Zettel* in a box, and the resulting book is entitled *Zettel*. This does
-not make Wittgenstein's box identical to Luhmann's collections or establish a
-further necessary condition for being a Zettelkasten. It illustrates the
-opposite point: the meaning of *Zettel*, *Zettelkasten*, and related practices
-is supplied by use and context, not by one Boolean test covering every
-historical object and every application of the words.
+The philosopher whose account of family resemblance is routinely used to explain 
+classification without necessary-and-sufficient conditions also left the fragments 
+later published as Zettel in a box-file. This does not make Wittgenstein's box 
+identical to Luhmann's collections or establish a further necessary condition for 
+being a Zettelkasten. The juxtaposition illustrates the opposite point: the meanings 
+of Zettel and Zettelkasten, and the classification of related practices, are supplied 
+by use and context, not by one Boolean test covering every historical object and every 
+application of the words.
 
 ## References
 
 - Ahrens, Sönke. *How to Take Smart Notes*. 2017; second edition, 2022.
-- Lengyel, F. [From Fleeting Notes to Project
-  Notes](From-Fleeting-Notes-to-Project-Notes).
+- Lengyel, F. [From Fleeting Notes to Project Notes](From-Fleeting-Notes-to-Project-Notes).
 - Rosch, Eleanor, and Carolyn B. Mervis. “Family Resemblances: Studies in the
   Internal Structure of Categories.” *Cognitive Psychology* 7, no. 4 (1975):
   573–605.
@@ -169,7 +168,7 @@ historical object and every application of the words.
   Zettelkasten und Manuskripte.” *Soziale Systeme* 19, no. 1 (2013): 167–183.
 - Wittgenstein, Ludwig. *Philosophical Investigations*. 4th ed. Edited by
   P. M. S. Hacker and Joachim Schulte; translated by G. E. M. Anscombe,
-  P. M. S. Hacker, and Schulte. Wiley-Blackwell, 2009. §§65–71.
+  P. M. S. Hacker, and Schulte. Wiley-Blackwell, 2009. §§65–71, 293.
 - Wittgenstein, Ludwig. *Zettel*. Edited by G. E. M. Anscombe and G. H. von
   Wright; translated by Anscombe. Oxford: Basil Blackwell, 1967. See the
   editors' preface.
