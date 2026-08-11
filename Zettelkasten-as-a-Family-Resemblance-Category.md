@@ -96,19 +96,21 @@ a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
 
-The logical point is that shared understanding can exist without an agreed
-necessary-and-sufficient criterion. If $B$ means that a discourse community
-accepts a common yes-or-no criterion and $U$ means that it has a shared
-practical and inferential understanding, then
+The logical point is:
+
+1. A generally accepted necessary-and-sufficient criterion would determine a
+   common extension of the term.
+2. Shared understanding can exist without such a criterion.
+3. Therefore, the absence of an agreed criterion does not imply the absence of
+   shared understanding.
+
+In symbols, if $B$ means that a discourse community accepts a common
+yes-or-no criterion and $U$ means that it has a shared practical and
+inferential understanding, then
 
 $$
-U \not\Rightarrow B.
-$$
-
-Since $U \Rightarrow B$ and $\neg B \Rightarrow \neg U$ are contrapositives,
-this is equivalent to
-
-$$
+U \not\Rightarrow B
+\qquad\text{and consequently}\qquad
 \neg B \not\Rightarrow \neg U.
 $$
 
