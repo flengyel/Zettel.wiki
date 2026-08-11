@@ -1,5 +1,5 @@
 In contemporary English-language Zettelkasten and personal knowledge
-management discourse, *Zettelkasten* functions as a family-resemblance
+management discourse, _Zettelkasten_ functions as a family-resemblance
 category organized around central exemplars. Niklas Luhmann's two collections
 and associated practice supply the primary historical exemplars. Sönke Ahrens
 supplies an influential contemporary interpretation of the workflow and the
@@ -58,7 +58,7 @@ physical and organizational mechanisms.
 On this account, the category exhibits prototype effects: some cases are
 treated as more central or representative than others. This descriptive claim
 does not require the stronger psychological hypothesis that speakers represent
-the category by one abstract prototype. Here *exemplar* denotes a historically
+the category by one abstract prototype. Here _exemplar_ denotes a historically
 given reference case, not a claim about how speakers store or retrieve
 categories. The category itself is connected by overlapping similarities.
 
@@ -77,7 +77,7 @@ common understanding. Consider statements such as:
 - “Obsidian can be used as a Zettelkasten.”
 - “zkn3 is closer to a traditional card index.”
 
-If *Zettelkasten* supplied no common comparison space, these statements would
+If _Zettelkasten_ supplied no common comparison space, these statements would
 be arbitrary juxtapositions. They are not. Readers understand both the
 comparisons and the grounds on which someone might dispute them.
 
@@ -120,7 +120,7 @@ either central or boundary cases.
 
 ## Scope and polysemy
 
-The German word *Zettelkasten* has ordinary, historical, commercial, and
+The German word _Zettelkasten_ has ordinary, historical, commercial, and
 technical uses. It can refer literally to a box containing slips, to particular
 physical collections, to a method, or to software. This polysemy does not
 prevent contextual understanding. A specialized discussion of Zettelkasten
@@ -132,7 +132,7 @@ scope. That requirement is compatible with common understanding in ordinary
 discussion. It distinguishes the lack of a universal definition from the lack
 of a shared subject.
 
-## Wittgenstein's *Zettel*
+## Wittgenstein's _Zettel_
 
 Wittgenstein supplies the figure from which this book’s title is borrowed. 
 In the _Philosophical Investigations_ §293, everyone has a box, everyone calls the 
@@ -153,22 +153,22 @@ classification without necessary-and-sufficient conditions also left the fragmen
 later published as Zettel in a box-file. This does not make Wittgenstein's box 
 identical to Luhmann's collections or establish a further necessary condition for 
 being a Zettelkasten. The juxtaposition illustrates the opposite point: the meanings 
-of Zettel and Zettelkasten, and the classification of related practices, are supplied 
+of _Zettel_ and _Zettelkasten_, and the classification of related practices, are supplied 
 by use and context, not by one Boolean test covering every historical object and every 
 application of the words.
 
 ## References
 
-- Ahrens, Sönke. *How to Take Smart Notes*. 2017; second edition, 2022.
+- Ahrens, Sönke. _How to Take Smart Notes_. 2017; second edition, 2022.
 - Lengyel, F. [From Fleeting Notes to Project Notes](From-Fleeting-Notes-to-Project-Notes).
 - Rosch, Eleanor, and Carolyn B. Mervis. “Family Resemblances: Studies in the
-  Internal Structure of Categories.” *Cognitive Psychology* 7, no. 4 (1975):
+  Internal Structure of Categories.” _Cognitive Psychology_ 7, no. 4 (1975):
   573–605.
 - Schmidt, Johannes F. K. “Der Nachlass Niklas Luhmanns – eine erste Sichtung:
-  Zettelkasten und Manuskripte.” *Soziale Systeme* 19, no. 1 (2013): 167–183.
-- Wittgenstein, Ludwig. *Philosophical Investigations*. 4th ed. Edited by
+  Zettelkasten und Manuskripte.” _Soziale Systeme_ 19, no. 1 (2013): 167–183.
+- Wittgenstein, Ludwig. _Philosophical Investigations_. 4th ed. Edited by
   P. M. S. Hacker and Joachim Schulte; translated by G. E. M. Anscombe,
   P. M. S. Hacker, and Schulte. Wiley-Blackwell, 2009. §§65–71, 293.
-- Wittgenstein, Ludwig. *Zettel*. Edited by G. E. M. Anscombe and G. H. von
+- Wittgenstein, Ludwig. _Zettel_. Edited by G. E. M. Anscombe and G. H. von
   Wright; translated by Anscombe. Oxford: Basil Blackwell, 1967. See the
   editors' preface.
