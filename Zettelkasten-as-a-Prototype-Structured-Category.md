@@ -1,3 +1,5 @@
+# Zettelkasten as a Prototype-Structured Category
+
 In contemporary English-language Zettelkasten and personal knowledge
 management discourse, *Zettelkasten* names a prototype-structured category.
 The category is anchored principally in Niklas Luhmann's two collections and
@@ -84,7 +86,7 @@ differ.
 ## Common understanding without a Boolean test
 
 Common understanding does not require a generally accepted predicate
-$Z(x)$ that classifies every possible object $x$ as either a Zettelkasten or not
+\(Z(x)\) that classifies every possible object as either a Zettelkasten or not
 a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
@@ -97,15 +99,15 @@ The logical point is:
 3. Therefore, the absence of an agreed criterion does not imply the absence of
    shared understanding.
 
-In symbols, if $B$ means that a discourse community accepts a common
-yes-or-no criterion and $U$ means that it has a shared practical and
+In symbols, if \(B\) means that a discourse community accepts a common
+yes-or-no criterion and \(U\) means that it has a shared practical and
 inferential understanding, then
 
-$$
-U \not\Rightarrow B
+\[
+U \not\!\Rightarrow B
 \qquad\text{and consequently}\qquad
-\neg B \not\Rightarrow \neg U.
-$$
+\neg B \not\!\Rightarrow \neg U.
+\]
 
 The absence of an agreed criterion establishes only the absence of an agreed
 treatment of every boundary case.
@@ -123,6 +125,25 @@ Claims intended to cover all Zettelkasten systems may require an explicit
 scope. That requirement is compatible with common understanding in ordinary
 discussion. It distinguishes the lack of a universal definition from the lack
 of a shared subject.
+
+## Wittgenstein's *Zettel*
+
+There is a pertinent historical irony. Wittgenstein's *Zettel*, first
+published in 1967 and edited by G. E. M. Anscombe and G. H. von Wright, was
+made from fragments that Wittgenstein had cut from typescripts and left in a
+box-file. The editors report that some other fragments were handwritten,
+apparently to supplement remarks on particular subjects already preserved in
+the box. Peter Geach arranged the cuttings, some of which had been clipped
+together while others remained loose.
+
+The philosopher whose account of family resemblance is routinely used to
+explain classification without necessary-and-sufficient conditions therefore
+kept *Zettel* in a box, and the resulting book is entitled *Zettel*. This does
+not make Wittgenstein's box identical to Luhmann's collections or establish a
+further necessary condition for being a Zettelkasten. It illustrates the
+opposite point: the meaning of *Zettel*, *Zettelkasten*, and related practices
+is supplied by use and context, not by one Boolean test covering every
+historical object and every application of the words.
 
 ## Conclusion
 
@@ -144,3 +165,6 @@ sharp boundary.
   Notes](From-Fleeting-Notes-to-Project-Notes).
 - Schmidt, Johannes F. K. “Der Nachlass Niklas Luhmanns – eine erste Sichtung:
   Zettelkasten und Manuskripte.” *Soziale Systeme* 19, no. 1 (2013): 167–183.
+- Wittgenstein, Ludwig. *Zettel*. Edited by G. E. M. Anscombe and G. H. von
+  Wright; translated by Anscombe. Oxford: Basil Blackwell, 1967. See the
+  editors' preface.
