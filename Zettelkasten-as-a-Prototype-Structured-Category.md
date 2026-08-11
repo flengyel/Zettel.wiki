@@ -1,5 +1,3 @@
-# Zettelkasten as a Prototype-Structured Category
-
 In contemporary English-language Zettelkasten and personal knowledge
 management discourse, *Zettelkasten* names a prototype-structured category.
 The category is anchored principally in Niklas Luhmann's two collections and
