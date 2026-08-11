@@ -150,7 +150,7 @@ together while others remained loose.
 
 The philosopher whose account of family resemblance is routinely used to explain 
 classification without necessary-and-sufficient conditions also left the fragments 
-later published as Zettel in a box-file. This does not make Wittgenstein's box 
+later published as _Zettel_ in a box-file. This does not make Wittgenstein's box 
 identical to Luhmann's collections or establish a further necessary condition for 
 being a Zettelkasten. The juxtaposition illustrates the opposite point: the meanings 
 of _Zettel_ and _Zettelkasten_, and the classification of related practices, are supplied 
