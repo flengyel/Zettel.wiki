@@ -20,6 +20,8 @@ The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](ht
 
 Ahrens, S&ouml;nke. 2022. How to take smart notes: one simple technique to boost writing, learning and thinking. 2nd edition, revised and expanded edition.
 
+Doto, Bob. 2024. _A System for Writing_. Old New Traditions.
+
 Hofstadter, Richard. 1963. Anti-Intellectualism in American Life. Vintage Books.
 
 Leiter, Brian. 2012. “The Circumstances of Civility.” In Civility and Democracy in America: A Reasonable Understanding, edited by Cornell Clayton and Richard Elgar. University of Chicago Public Law Working Paper, No. 351. Washington State University Press. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1804544.
