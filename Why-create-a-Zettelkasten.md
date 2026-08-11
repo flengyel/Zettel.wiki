@@ -12,7 +12,7 @@ I owe the distinction between intellectuals, who follow ideas wherever they may 
 
 ## Don't believe the hype
 
-With its protean capacity to co-opt anything for profit, the market [tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals, reducing a system for developing ideas and producing written work to the capture, classification, linking, and retrieval of notes (Doto 2024). Ahrens (2022) and Doto (2024) present the Zettelkasten as a system for developing ideas and producing written work.
+With its protean capacity to co-opt anything for profit, the market [tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary “personal knowledge management” (PKM) market is non-neutral: it commonly presents note-making as a productivity instrument for professionals, reducing the Zettelkasten from the system for developing ideas and producing written work presented by Ahrens (2022) and Doto (2024) to the capture, classification, linking, and retrieval of notes.
 
 The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](https://github.com/flengyel/Zettel.wiki) were designed to resist the pull toward instrumentalism and to prefer inspectable artifacts to anecdotal productivity hacks and heuristics. After all, we're talking about note taking.
 
@@ -23,7 +23,3 @@ Ahrens, S&ouml;nke. 2022. How to take smart notes: one simple technique to boost
 Hofstadter, Richard. 1963. Anti-Intellectualism in American Life. Vintage Books.
 
 Leiter, Brian. 2012. “The Circumstances of Civility.” In Civility and Democracy in America: A Reasonable Understanding, edited by Cornell Clayton and Richard Elgar. University of Chicago Public Law Working Paper, No. 351. Washington State University Press. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1804544.
-
----
-
-<small><sup>&dagger;</sup>The acronym "NMS" for "Note Management System" works for me.</small>
