@@ -134,6 +134,12 @@ of a shared subject.
 
 ## Wittgenstein's *Zettel*
 
+Wittgenstein also supplies the figure from which this book’s title is borrowed. 
+In the Philosophical Investigations §293, everyone has a box, everyone calls the 
+thing in it a “beetle,” and no one can look into anyone else’s box. The boxes might 
+contain different things, or nothing at all, without affecting the word’s use. 
+The private object drops out of the language-game.
+
 There is a pertinent historical irony. Wittgenstein's *Zettel*, first
 published in 1967 and edited by G. E. M. Anscombe and G. H. von Wright, was
 made from fragments Wittgenstein had left in a box-file, most of them cut from
