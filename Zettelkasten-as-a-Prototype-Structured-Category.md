@@ -86,7 +86,7 @@ differ.
 ## Common understanding without a Boolean test
 
 Common understanding does not require a generally accepted predicate
-\(Z(x)\) that classifies every possible object as either a Zettelkasten or not
+$Z(x)$ that classifies every possible object $x$ as either a Zettelkasten or not
 a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
@@ -99,15 +99,15 @@ The logical point is:
 3. Therefore, the absence of an agreed criterion does not imply the absence of
    shared understanding.
 
-In symbols, if \(B\) means that a discourse community accepts a common
-yes-or-no criterion and \(U\) means that it has a shared practical and
+In symbols, if $B$ means that a discourse community accepts a common
+yes-or-no criterion and $U$ means that it has a shared practical and
 inferential understanding, then
 
-\[
+$$
 U \not\!\Rightarrow B
 \qquad\text{and consequently}\qquad
 \neg B \not\!\Rightarrow \neg U.
-\]
+$$
 
 The absence of an agreed criterion establishes only the absence of an agreed
 treatment of every boundary case.
