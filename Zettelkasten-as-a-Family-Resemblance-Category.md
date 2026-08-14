@@ -1,7 +1,7 @@
 In contemporary English-language Zettelkasten and personal knowledge
 management discourse, _Zettelkasten_ functions as a family-resemblance
 category organized around central exemplars. Niklas Luhmann's two collections
-and associated practice supply the primary historical exemplars.[^1] Sönke Ahrens
+and associated practice supply the primary historical exemplars.<sup>[1](#notes)</sup> Sönke Ahrens
 supplies an influential contemporary interpretation of the workflow and the
 terminology from which its note categories can be reconstructed. Systems are
 understood as more or less closely related to these historical and
@@ -157,13 +157,15 @@ of _Zettel_ and _Zettelkasten_, and the classification of related practices, are
 by use and context, not by one Boolean test covering every historical object and every 
 application of the words.
 
-[^1]: The centrality of Luhmann is a fact about the current discourse rather
-    than about the practice. A longer historical scope would include different
-    cases, going back at least to Gessner and taking in the commonplace-book
-    tradition (cf. Blair, _Too Much to Know_). Chris Aldrich has documented
-    that longer tradition and has argued that current usage of _Zettelkasten_
-    is narrower than the historical record warrants; see "Zettelkasten
-    Overreach" (2022) and "A Note on the Cargo Cult of Zettelkasten" (2023).
+## Notes
+
+1. The centrality of Luhmann is a fact about the current discourse rather than
+   about the practice. A longer historical scope would include different cases,
+   going back at least to Gessner and taking in the commonplace-book tradition
+   (cf. Blair, _Too Much to Know_). Chris Aldrich has documented that longer
+   tradition and has argued that current usage of _Zettelkasten_ is narrower
+   than the historical record warrants; see "Zettelkasten Overreach" (2022) and
+   "A Note on the Cargo Cult of Zettelkasten" (2023).
 
 ## References
 
