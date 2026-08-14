@@ -1,7 +1,7 @@
 In contemporary English-language Zettelkasten and personal knowledge
 management discourse, _Zettelkasten_ functions as a family-resemblance
 category organized around central exemplars. Niklas Luhmann's two collections
-and associated practice supply the primary historical exemplars. Sönke Ahrens
+and associated practice supply the primary historical exemplars.[^1] Sönke Ahrens
 supplies an influential contemporary interpretation of the workflow and the
 terminology from which its note categories can be reconstructed. Systems are
 understood as more or less closely related to these historical and
@@ -31,7 +31,7 @@ account.
   programs supply implementation cases:** materially different systems that
   can occupy some or all of the roles abstracted from Luhmann and Ahrens.
 
-This three-level distinction explains why a historical argument about
+This tripartite distinction explains why a historical argument about
 Luhmann's collections, a terminological argument about Ahrens, and a practical
 comparison of software belong to the same discussion without reducing to one
 another.
@@ -157,9 +157,26 @@ of _Zettel_ and _Zettelkasten_, and the classification of related practices, are
 by use and context, not by one Boolean test covering every historical object and every 
 application of the words.
 
+[^1]: The centrality of Luhmann is a fact about the current discourse rather
+    than about the practice. A longer historical scope would include different
+    cases, going back at least to Gessner and taking in the commonplace-book
+    tradition (cf. Blair, _Too Much to Know_). Chris Aldrich has documented
+    that longer tradition and has argued that current usage of _Zettelkasten_
+    is narrower than the historical record warrants; see "Zettelkasten
+    Overreach" (2022) and "A Note on the Cargo Cult of Zettelkasten" (2023).
+
 ## References
 
 - Ahrens, Sönke. _How to Take Smart Notes_. 2017; second edition, 2022.
+- Aldrich, Chris. “Zettelkasten Overreach.” _BoffoSocko_, February 5, 2022.
+  https://boffosocko.com/2022/02/05/zettelkasten-overreach/
+- Aldrich, Chris. “A Note on the Cargo Cult of Zettelkasten.” _BoffoSocko_,
+  February 3, 2023.
+  https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/
+- Blair, Ann M. _Too Much to Know: Managing Scholarly Information before the
+  Modern Age_. New Haven: Yale University Press, 2010.
+- Gessner, Konrad. _Pandectarum sive partitionum universalium libri XXI_.
+  Zurich: Christoph Froschauer, 1548.
 - Lengyel, F. [From Fleeting Notes to Project Notes](From-Fleeting-Notes-to-Project-Notes).
 - Rosch, Eleanor, and Carolyn B. Mervis. “Family Resemblances: Studies in the
   Internal Structure of Categories.” _Cognitive Psychology_ 7, no. 4 (1975):
