@@ -77,7 +77,7 @@ common understanding. Consider statements such as:
 - “Obsidian can be used as a Zettelkasten.”
 - “zkn3 is closer to a traditional card index.”
 
-If _Zettelkasten_ supplied no common comparison space, these statements would
+If _Zettelkasten_ supplied no shared basis for comparison, these statements would
 be arbitrary juxtapositions. They are not. Readers understand both the
 comparisons and the grounds on which someone might dispute them.
 
@@ -91,7 +91,7 @@ differ.
 ## Common understanding without a Boolean test
 
 Common understanding does not require a generally accepted predicate
-$Z(x)$ that classifies every possible object as either a Zettelkasten or not
+$Z(x)$ that classifies every possible object $x$ as either a Zettelkasten or not
 a Zettelkasten. It may instead consist in shared competence concerning central
 examples, relevant comparisons, ordinary inferences, and clear nonexamples,
 while leaving some cases indeterminate or disputed.
@@ -152,7 +152,7 @@ The philosopher whose account of family resemblance is routinely used to explain
 classification without necessary-and-sufficient conditions also left the fragments 
 later published as _Zettel_ in a box-file. This does not make Wittgenstein's box 
 identical to Luhmann's collections or establish a further necessary condition for 
-being a Zettelkasten. The juxtaposition illustrates the opposite point: the meanings 
+being a Zettelkasten. The juxtaposition illustrates the opposite: the meanings 
 of _Zettel_ and _Zettelkasten_, and the classification of related practices, are supplied 
 by use and context, not by one Boolean test covering every historical object and every 
 application of the words.
