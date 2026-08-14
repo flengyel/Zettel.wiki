@@ -159,13 +159,7 @@ application of the words.
 
 ## Notes
 
-1. The centrality of Luhmann is a fact about the current discourse rather than
-   about the practice. A longer historical scope would include different cases,
-   going back at least to Gessner and taking in the commonplace-book tradition
-   (cf. Blair, _Too Much to Know_). Chris Aldrich has documented that longer
-   tradition and has argued that current usage of _Zettelkasten_ is narrower
-   than the historical record warrants; see "Zettelkasten Overreach" (2022) and
-   "A Note on the Cargo Cult of Zettelkasten" (2023).
+1. The centrality of Luhmann is a fact about the current discourse rather than about the practice. A longer historical scope would include different cases, going back at least to Gessner (1548) and taking in the commonplace-book tradition (cf. Blair 2010). Chris Aldrich has documented that longer tradition and has argued that current usage of Zettelkasten is narrower than the historical record warrants (Aldrich 2022, 2023).
 
 ## References
 
