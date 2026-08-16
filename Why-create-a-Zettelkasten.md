@@ -12,13 +12,15 @@ I owe the distinction between intellectuals, who follow ideas wherever they may 
 
 ## Don't believe the hype
 
-With its protean capacity to co-opt anything for profit, the market [tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals, reducing the Zettelkasten from the system for developing ideas and producing written work presented by Ahrens (2022) and Doto (2024) to the capture, classification, linking, and retrieval of notes.
+With its protean capacity to co-opt anything for profit, the market [tells another story](https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/) (Aldrich 2023). Cultivating a Zettelkasten does not an intellectual make; thus, we see the Zettelkasten marketed to the mental technician as a "personal knowledge management" (PKM) system. The contemporary PKM market is non-neutral: it commonly presents note-making as a productivity instrument for professionals, reducing the Zettelkasten from the system for developing ideas and producing written work presented by Ahrens (2022) and Doto (2024) to the capture, classification, linking, and retrieval of notes.
 
 The [Zettel](https://github.com/flengyel/Zettel) repository and [Zettel Wiki](https://github.com/flengyel/Zettel.wiki) were designed to resist the pull toward instrumentalism and to prefer inspectable artifacts to anecdotal productivity hacks and heuristics. After all, we're talking about note taking.
 
 ## References
 
 Ahrens, S&ouml;nke. 2022. How to take smart notes: one simple technique to boost writing, learning and thinking. 2nd edition, revised and expanded edition.
+
+Aldrich, Chris. 2023. A Note on the Cargo Cult of Zettelkasten. https://boffosocko.com/2023/02/03/a-note-on-the-cargo-cult-of-zettelkasten/
 
 Doto, Bob. 2024. _A System for Writing_. Old New Traditions.
 
